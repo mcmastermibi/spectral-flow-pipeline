@@ -1,0 +1,132 @@
+{
+ "kind": "CubeQueryTableSchema",
+ "id": "164ac22363a06fda1d02b2c69cc9d2e49f8c4bef16c6f15e6240a47ae009ba65",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "row",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "logicle..filename.size_in_bytes",
+   "value": "65681472"
+  },
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "164ac22363a06fda1d02b2c69cc9d2e49f8c4bef16c6f15e6240a47ae009ba65"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 2416241,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "feccea8e-21f5-460e-b4c1-8b40f881a135",
+   "name": "logicle..filename",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "78810621-e670-4df8-9a90-bbeb490f3130",
+   "name": "logicle..event_id",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/16/4a/164ac22363a06fda1d02b2c69cc9d2e49f8c4bef16c6f15e6240a47ae009ba65",
+ "relation": {
+  "kind": "Relation",
+  "id": "e2858865-0cb5-463b-a841-79f0413aae64"
+ },
+ "size": 1928448,
+ "storageSize": 1928448.0,
+ "queryHash": "d065b6f666d6a393c007982b940bc037",
+ "queryTableType": "row",
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "Relation",
+   "id": "89036817-0e8c-4022-b127-d1ff8841587a"
+  },
+  "colColumns": [],
+  "rowColumns": [],
+  "axisQueries": [],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": []
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "",
+    "version": "",
+    "operatorId": "",
+    "operatorKind": "",
+    "propertyValues": [],
+    "url": {
+     "kind": "Url",
+     "uri": ""
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

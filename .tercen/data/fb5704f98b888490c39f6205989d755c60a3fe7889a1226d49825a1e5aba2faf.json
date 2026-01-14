@@ -1,0 +1,116 @@
+{
+ "kind": "CubeQueryTableSchema",
+ "id": "fb5704f98b888490c39f6205989d755c60a3fe7889a1226d49825a1e5aba2faf",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "row",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "scyan.Predicted_Population.size_in_bytes",
+   "value": "584"
+  },
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "fb5704f98b888490c39f6205989d755c60a3fe7889a1226d49825a1e5aba2faf"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 26,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "3683c0fc-806c-4711-8d1b-a6c67ba21af1",
+   "name": "scyan.Predicted_Population",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/fb/57/fb5704f98b888490c39f6205989d755c60a3fe7889a1226d49825a1e5aba2faf",
+ "relation": {
+  "kind": "Relation",
+  "id": "9036ae5d-51eb-4820-9e98-62eb0a200579"
+ },
+ "size": 0,
+ "storageSize": 8208.0,
+ "queryHash": "3a42e3be04e3cd08c66685e802d8d991",
+ "queryTableType": "row",
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "Relation",
+   "id": "7346d2f9-36e2-4d1a-9adf-409f58a3edf8"
+  },
+  "colColumns": [],
+  "rowColumns": [],
+  "axisQueries": [],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": []
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "",
+    "version": "",
+    "operatorId": "",
+    "operatorKind": "",
+    "propertyValues": [],
+    "url": {
+     "kind": "Url",
+     "uri": ""
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

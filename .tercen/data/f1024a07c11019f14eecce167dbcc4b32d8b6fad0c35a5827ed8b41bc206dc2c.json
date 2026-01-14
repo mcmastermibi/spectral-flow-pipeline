@@ -1,0 +1,111 @@
+{
+ "kind": "CubeQueryTableSchema",
+ "id": "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "column",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 2457000,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "ad53b3c9-9ac2-4265-b042-cfcf1ddf3c06",
+   "name": "scale..event_id",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/f1/02/f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c",
+ "relation": {
+  "kind": "Relation",
+  "id": "59b43b43-3fa6-49e5-80dd-943187073326"
+ },
+ "size": 0,
+ "storageSize": 2110040.0,
+ "queryHash": "3a42e3be04e3cd08c66685e802c6dcf0",
+ "queryTableType": "column",
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "Relation",
+   "id": "0ddc78fb-9d1c-4a9d-bc90-76e1757a6601"
+  },
+  "colColumns": [],
+  "rowColumns": [],
+  "axisQueries": [],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": []
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "",
+    "version": "",
+    "operatorId": "",
+    "operatorKind": "",
+    "propertyValues": [],
+    "url": {
+     "kind": "Url",
+     "uri": ""
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

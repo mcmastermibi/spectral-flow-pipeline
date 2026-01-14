@@ -1,0 +1,408 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "6d4988134916fa109aed0d952baeb3ca2e4a01f07d244284ed1efb3d2f0cb0d8",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "e0b8c910-d85d-11f0-aede-eb6357c0845a",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "6d4988134916fa109aed0d952baeb3ca2e4a01f07d244284ed1efb3d2f0cb0d8"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 25,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "1dc07374-1930-4365-bda4-d10920fd7201",
+   "name": ".ri",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "8d3bea8e-b437-4b90-a59b-5e76583aaa61",
+   "name": "centroid.mean_y",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "50ff625f-8ad9-4bf1-8564-c5a352622265",
+   "name": "centroid.mean_x",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/6d/49/6d4988134916fa109aed0d952baeb3ca2e4a01f07d244284ed1efb3d2f0cb0d8",
+ "relation": {
+  "kind": "Relation",
+  "id": "6d6fba17-3db9-41f5-8b8f-77367c227966"
+ },
+ "size": 0,
+ "storageSize": 720.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "CompositeRelation",
+   "id": "77f81c85-3f9b-4b92-abee-aba7df57ce5c",
+   "joinOperators": [
+    {
+     "kind": "JoinOperator",
+     "joinType": "leftOuter",
+     "leftPair": {
+      "kind": "ColumnPair",
+      "lColumns": [
+       "scale..filename",
+       "scale..event_id"
+      ],
+      "rColumns": [
+       "scale..filename",
+       "scale..event_id"
+      ]
+     },
+     "rightRelation": {
+      "kind": "RenameRelation",
+      "id": "5856bbb7-8e4b-4416-b362-8388b6a5b2b1",
+      "relation": {
+       "kind": "CompositeRelation",
+       "id": "c429195a-20e7-42da-aeb1-20866037564c",
+       "joinOperators": [
+        {
+         "kind": "JoinOperator",
+         "joinType": "leftOuter",
+         "leftPair": {
+          "kind": "ColumnPair",
+          "lColumns": [
+           ".ci"
+          ],
+          "rColumns": [
+           "38774d27d6ce3f9c43e5e1d5bda599331255ca5cef69ea27723d6eec9cd2e43f._rids"
+          ]
+         },
+         "rightRelation": {
+          "kind": "SimpleRelation",
+          "id": "38774d27d6ce3f9c43e5e1d5bda599331255ca5cef69ea27723d6eec9cd2e43f",
+          "index": 5
+         }
+        }
+       ],
+       "mainRelation": {
+        "kind": "SimpleRelation",
+        "id": "2d94bf18c502d0e37c53c73b14855f7c5de0b94a4042429e6aa897decb0b8b5c",
+        "index": 4
+       }
+      },
+      "inNames": [
+       "umap.umap.1",
+       "umap.umap.2",
+       ".ci",
+       "2d94bf18c502d0e37c53c73b14855f7c5de0b94a4042429e6aa897decb0b8b5c._rids",
+       "2d94bf18c502d0e37c53c73b14855f7c5de0b94a4042429e6aa897decb0b8b5c.tlbId",
+       "scale..filename",
+       "scale..event_id",
+       "38774d27d6ce3f9c43e5e1d5bda599331255ca5cef69ea27723d6eec9cd2e43f._rids",
+       "38774d27d6ce3f9c43e5e1d5bda599331255ca5cef69ea27723d6eec9cd2e43f.tlbId",
+       "scale..filename",
+       "scale..event_id"
+      ],
+      "outNames": [
+       "umap.umap.1",
+       "umap.umap.2",
+       ".ci",
+       "2d94bf18c502d0e37c53c73b14855f7c5de0b94a4042429e6aa897decb0b8b5c._rids",
+       "2d94bf18c502d0e37c53c73b14855f7c5de0b94a4042429e6aa897decb0b8b5c.tlbId",
+       "scale..filename",
+       "scale..event_id",
+       "38774d27d6ce3f9c43e5e1d5bda599331255ca5cef69ea27723d6eec9cd2e43f._rids",
+       "38774d27d6ce3f9c43e5e1d5bda599331255ca5cef69ea27723d6eec9cd2e43f.tlbId",
+       "umap..filename",
+       "umap..event_id"
+      ]
+     }
+    }
+   ],
+   "mainRelation": {
+    "kind": "CompositeRelation",
+    "id": "14b5a301-7a22-455d-be2c-aae5ac5947d7",
+    "joinOperators": [
+     {
+      "kind": "JoinOperator",
+      "joinType": "leftOuter",
+      "leftPair": {
+       "kind": "ColumnPair",
+       "lColumns": [
+        "scale..event_id"
+       ],
+       "rColumns": [
+        "scale..event_id"
+       ]
+      },
+      "rightRelation": {
+       "kind": "RenameRelation",
+       "id": "c70450f2-59d2-4955-9051-a2a66e5056fa",
+       "relation": {
+        "kind": "CompositeRelation",
+        "id": "178838f2-93a2-4438-87bf-35d6abc89b95",
+        "joinOperators": [
+         {
+          "kind": "JoinOperator",
+          "joinType": "leftOuter",
+          "leftPair": {
+           "kind": "ColumnPair",
+           "lColumns": [
+            ".id1"
+           ],
+           "rColumns": [
+            ".id2"
+           ]
+          },
+          "rightRelation": {
+           "kind": "SimpleRelation",
+           "id": "230a0430bb740fad3a4ef6d5d662e4a1aa197d4bcc69fad676a8bd6e8af70237",
+           "index": 3
+          }
+         }
+        ],
+        "mainRelation": {
+         "kind": "CompositeRelation",
+         "id": "c18deb45-4530-44cf-b772-093e8d799952",
+         "joinOperators": [
+          {
+           "kind": "JoinOperator",
+           "joinType": "leftOuter",
+           "leftPair": {
+            "kind": "ColumnPair",
+            "lColumns": [
+             ".ci"
+            ],
+            "rColumns": [
+             "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c._rids"
+            ]
+           },
+           "rightRelation": {
+            "kind": "SimpleRelation",
+            "id": "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c",
+            "index": 2
+           }
+          }
+         ],
+         "mainRelation": {
+          "kind": "SimpleRelation",
+          "id": "38149b096103cb1661de9286fd883afa6452850c2758ac0e7d909102a7841955",
+          "index": 1
+         }
+        }
+       },
+       "inNames": [
+        "scyan.Log_Prob",
+        ".ci",
+        ".id1",
+        "38149b096103cb1661de9286fd883afa6452850c2758ac0e7d909102a7841955._rids",
+        "38149b096103cb1661de9286fd883afa6452850c2758ac0e7d909102a7841955.tlbId",
+        "scale..event_id",
+        "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c._rids",
+        "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c.tlbId",
+        "scyan.Predicted_Population",
+        ".id2",
+        "230a0430bb740fad3a4ef6d5d662e4a1aa197d4bcc69fad676a8bd6e8af70237._rids",
+        "230a0430bb740fad3a4ef6d5d662e4a1aa197d4bcc69fad676a8bd6e8af70237.tlbId",
+        "scale..event_id"
+       ],
+       "outNames": [
+        "scyan.Log_Prob",
+        ".ci",
+        ".id1",
+        "38149b096103cb1661de9286fd883afa6452850c2758ac0e7d909102a7841955._rids",
+        "38149b096103cb1661de9286fd883afa6452850c2758ac0e7d909102a7841955.tlbId",
+        "scale..event_id",
+        "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c._rids",
+        "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c.tlbId",
+        "scyan.Predicted_Population",
+        ".id2",
+        "230a0430bb740fad3a4ef6d5d662e4a1aa197d4bcc69fad676a8bd6e8af70237._rids",
+        "230a0430bb740fad3a4ef6d5d662e4a1aa197d4bcc69fad676a8bd6e8af70237.tlbId",
+        "scyan..event_id"
+       ]
+      }
+     }
+    ],
+    "mainRelation": {
+     "kind": "RenameRelation",
+     "id": "0c9cedbb-e290-4ae4-8acc-e98afd6e92b8",
+     "relation": {
+      "kind": "SimpleRelation",
+      "id": "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b",
+      "index": 0
+     },
+     "inNames": [
+      "ds4..filename",
+      "ds4..event_id",
+      "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b._rids",
+      "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b.tlbId",
+      "ds4..filename",
+      "ds4..event_id"
+     ],
+     "outNames": [
+      "ds4..filename",
+      "ds4..event_id",
+      "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b._rids",
+      "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b.tlbId",
+      "scale..filename",
+      "scale..event_id"
+     ]
+    }
+   }
+  },
+  "colColumns": [],
+  "rowColumns": [
+   {
+    "kind": "Factor",
+    "name": "scyan.Predicted_Population",
+    "type": "string"
+   }
+  ],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "umap.umap.2",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "umap.umap.1",
+     "type": "double"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [],
+    "colors": [],
+    "preprocessors": []
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": []
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "centroid",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "Mean",
+    "version": "1.3.2",
+    "operatorId": "21",
+    "operatorKind": "ROperator",
+    "propertyValues": [],
+    "url": {
+     "kind": "Url",
+     "uri": "https://github.com/tercen/mean_operator"
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [
+    {
+     "kind": "Pair",
+     "key": "cpu",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "ram",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "cpu-shares",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "tercen.collect.stats",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "debug",
+     "value": "false"
+    }
+   ],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

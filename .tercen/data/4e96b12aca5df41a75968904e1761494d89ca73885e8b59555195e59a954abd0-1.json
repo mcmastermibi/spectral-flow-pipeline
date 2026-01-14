@@ -1,0 +1,390 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "4e96b12aca5df41a75968904e1761494d89ca73885e8b59555195e59a954abd0-1",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "5cd1e050-d835-11f0-aede-eb6357c0845a",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "4e96b12aca5df41a75968904e1761494d89ca73885e8b59555195e59a954abd0"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 5228000,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "973a5521-5bdf-42f4-a0e6-ae4363c841bf",
+   "name": ".ci",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "4bcf5abc-5965-4711-b560-798a8f1de3b3",
+   "name": "downsample.random_sequence",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "977b47fb-17ff-4b87-add2-c7ae860e8515",
+   "name": "downsample.random_percentage",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/4e/96/4e96b12aca5df41a75968904e1761494d89ca73885e8b59555195e59a954abd0",
+ "relation": {
+  "kind": "Relation",
+  "id": "3a143993-32b6-4bf9-af26-ca7021d387b9"
+ },
+ "size": 0,
+ "storageSize": 53271560.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "CompositeRelation",
+   "id": "1c097837-2e12-4b26-b924-6df8e4f4e2a1",
+   "joinOperators": [
+    {
+     "kind": "JoinOperator",
+     "joinType": "r.o.f",
+     "leftPair": {
+      "kind": "ColumnPair",
+      "lColumns": [
+       "channel.variable"
+      ],
+      "rColumns": [
+       "annot.fcs_colname"
+      ]
+     },
+     "rightRelation": {
+      "kind": "RenameRelation",
+      "id": "54ade14d-2682-4568-a1a4-1c6069e7088d",
+      "relation": {
+       "kind": "RenameRelation",
+       "id": "07a9f5db-82e4-48ac-9d52-51aba3a0aded",
+       "relation": {
+        "kind": "SimpleRelation",
+        "id": "f0a7a1551a46f7244898fc46699707822308913969e4972dc78751a08d3e25e7",
+        "index": 2
+       },
+       "inNames": [
+        "fcs_colname",
+        "antigen",
+        "marker_class",
+        "combined",
+        "f0a7a1551a46f7244898fc46699707822308913969e4972dc78751a08d3e25e7._rids"
+       ],
+       "outNames": [
+        "fcs_colname",
+        "antigen",
+        "marker_class",
+        "combined",
+        "rowId"
+       ]
+      },
+      "inNames": [
+       "fcs_colname",
+       "antigen",
+       "marker_class",
+       "combined",
+       "rowId"
+      ],
+      "outNames": [
+       "annot.fcs_colname",
+       "annot.antigen",
+       "annot.marker_class",
+       "annot.combined",
+       "annot.rowId"
+      ]
+     }
+    }
+   ],
+   "mainRelation": {
+    "kind": "GatherRelation",
+    "id": "211c0b32-4be2-4de4-b1fd-4ac65758a4e9",
+    "relation": {
+     "kind": "CompositeRelation",
+     "id": "e5df8309-8c32-421d-b89d-5fcac3bc2de1",
+     "joinOperators": [
+      {
+       "kind": "JoinOperator",
+       "joinType": "leftOuter",
+       "leftPair": {
+        "kind": "ColumnPair",
+        "lColumns": [
+         "event_id"
+        ],
+        "rColumns": [
+         "event_id"
+        ]
+       },
+       "rightRelation": {
+        "kind": "SimpleRelation",
+        "id": "71fb5c5fd0e79dc22a126f0a62730f197ee6a57cf6f8a929e781c9ccdc3cf356-1",
+        "index": 1
+       }
+      }
+     ],
+     "mainRelation": {
+      "kind": "SimpleRelation",
+      "id": "b4dc454b7723e41c19de0d1ae7020233e149c43527a92c966f38e1a4ed917d6f-1",
+      "index": 0
+     }
+    },
+    "names": [
+     "BUV395-A",
+     "BUV563-A",
+     "BUV615-A",
+     "BUV661-A",
+     "BUV805-A",
+     "BV421-A",
+     "Pacific Blue-A",
+     "BV510-A",
+     "cFluor V547-A",
+     "BV570-A",
+     "BV605-A",
+     "BV650-A",
+     "BV711-A",
+     "BV750-A",
+     "BV785-A",
+     "BB515-A",
+     "cFluor B532-A",
+     "BD H Real Blue 780-A",
+     "PE-A",
+     "PE-Dazzle594-A",
+     "PE-Fire 640-A",
+     "PE-Cy5-A",
+     "PE-Fire 700-A",
+     "cFluor BYG750-A",
+     "PE-Cy7-A",
+     "PE-Fire810-A",
+     "APC-A",
+     "Alexa Fluor 647-A",
+     "Spark NIR 685-A",
+     "R718-A",
+     "ViaDye Red--A",
+     "APC-Fire 750-A",
+     "cFluor R840-A",
+     "AF-A"
+    ],
+    "valueName": "channel.value",
+    "variableName": "channel.variable",
+    "valueType": "double",
+    "gatherType": ""
+   }
+  },
+  "colColumns": [
+   {
+    "kind": "Factor",
+    "name": "event_id",
+    "type": "double"
+   }
+  ],
+  "rowColumns": [
+   {
+    "kind": "Factor",
+    "name": "annot.fcs_colname",
+    "type": "string"
+   },
+   {
+    "kind": "Factor",
+    "name": "annot.antigen",
+    "type": "string"
+   }
+  ],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "event_id",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "",
+     "type": "string"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [],
+    "colors": [
+     {
+      "kind": "Factor",
+      "name": "filename",
+      "type": "string"
+     }
+    ],
+    "preprocessors": []
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": [
+    {
+     "kind": "NamedFilter",
+     "logical": "or",
+     "not": false,
+     "filterExprs": [
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "state",
+       "factor": {
+        "kind": "Factor",
+        "name": "annot.marker_class",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "type",
+       "factor": {
+        "kind": "Factor",
+        "name": "annot.marker_class",
+        "type": "string"
+       },
+       "preProcessors": []
+      }
+     ],
+     "meta": [],
+     "name": "annot.marker_class"
+    }
+   ]
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "downsample",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "Downsample",
+    "version": "3.0.0",
+    "operatorId": "11",
+    "operatorKind": "ROperator",
+    "propertyValues": [
+     {
+      "kind": "PropertyValue",
+      "name": "seed",
+      "value": "42"
+     }
+    ],
+    "url": {
+     "kind": "Url",
+     "uri": "https://github.com/tercen/downsample_operator"
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [
+    {
+     "kind": "Pair",
+     "key": "cpu",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "ram",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "cpu-shares",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "tercen.collect.stats",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "debug",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "preferred.run.ctx",
+     "value": ""
+    }
+   ],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

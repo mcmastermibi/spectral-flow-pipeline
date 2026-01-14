@@ -1,0 +1,42 @@
+{
+ "kind": "TableSchema",
+ "id": "68",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "crabs_wide.csv",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 0,
+ "columns": [],
+ "dataDirectory": "",
+ "relation": {
+  "kind": "SimpleRelation",
+  "id": "5e67130ff7a356c4f7708e728bcb6d1830f08138a1a91338cc5f0a0513c248ad",
+  "index": 0
+ },
+ "size": 0,
+ "storageSize": 0.0
+}

@@ -1,0 +1,1192 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "de25763831fc65aca5638870aca507bb66915f394b9c96d67448252e9c72db2a",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "dac4b2a0-a07f-11f0-bfda-c9300f90e7c4",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "de25763831fc65aca5638870aca507bb66915f394b9c96d67448252e9c72db2a"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 2288423,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "43063e4e-4901-4936-9e5f-651eaf9ef69f",
+   "name": "transf.CCR4",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "2860f5a2-78cf-43d8-a64e-c2c39bc36fb9",
+   "name": "transf.CCR6",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "7fe953ce-ca8d-4c24-acf5-2ae8cc29e315",
+   "name": "transf.CCR7",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "789efcfe-84f4-48f7-be70-062cf2ec6551",
+   "name": "transf.CD127",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "589c4378-b8b6-4683-b788-022d78721c13",
+   "name": "transf.CD14",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "720af695-0078-4adb-b835-a309c2fdc2b4",
+   "name": "transf.CD16",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "f1f40844-577c-4a31-9969-171a85b7f602",
+   "name": "transf.CD161",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "e61a2098-9c1a-4f46-9c4a-a8443d416560",
+   "name": "transf.CD19",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "f2b2a8ad-9efd-4058-8ff1-366c9b35d225",
+   "name": "transf.CD25",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "826236b4-8847-4d4f-a545-2fe35bce3a31",
+   "name": "transf.CD27",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "1f5df864-e6c0-4706-8951-0557cf72917a",
+   "name": "transf.CD28",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "6be34fc3-8e85-4c75-9ae6-b60d6e7a72bd",
+   "name": "transf.CD3",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "e9279f70-1df2-4213-97f7-626128093581",
+   "name": "transf.CD38",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "ea9bbf4a-5bd0-4cc6-8bef-756deb4806c7",
+   "name": "transf.CD4",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "45210353-f701-4d86-881a-c7cdcf3255f5",
+   "name": "transf.CD45",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "2b2d35e9-1acb-423d-bd10-7a327e7bcf85",
+   "name": "transf.CD45RA",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d2245c54-fd0c-4150-a972-8b5a2a6d0f49",
+   "name": "transf.CD56",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "81afaab4-5bbb-49b2-ac10-09d7f41b4d25",
+   "name": "transf.CD57",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "a5d045ac-3887-4ab0-aed1-26ee605880c6",
+   "name": "transf.CD8",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d20e5382-5053-4ad4-8652-940f5eea3c49",
+   "name": "transf.CD95",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "56084a17-3555-4131-8195-64ab983ca092",
+   "name": "transf.CTLA-4",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "bb7bc788-15e2-4e4e-8049-6c7eca5d202e",
+   "name": "transf.CXCR3",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "ac4e570b-126f-493a-838e-da0eb7418d60",
+   "name": "transf.CXCR5",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "dd161cc9-03f3-4598-a6a1-280a8282df43",
+   "name": "transf.HLA-DR",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "6ee90e96-94a7-4925-bf70-94120fdcd5ff",
+   "name": "transf.ICOS",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "bcddf365-51c4-45f3-a715-0f2dd78b2330",
+   "name": "transf.LAG-3",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "3d8214fb-c680-4378-b5ce-fbd57ece2425",
+   "name": "transf.Live-Dead",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "4060c3c5-5cd7-4e95-8edf-4139ee32f50c",
+   "name": "transf.NKG2A",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d8bd04d0-c664-4b8e-8fde-c8d1a7e57fe7",
+   "name": "transf.NKG2D",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "2c783f2b-fba5-4f07-8e5c-9b963db1ecdb",
+   "name": "transf.NKP44",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "65820b6d-81af-4062-8e51-5f31a418c25a",
+   "name": "transf.PD-1",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "21fd7652-ff49-4e2d-b993-6ad8fba0f7e1",
+   "name": "transf.TCRgd",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "f1164e2f-90cc-4837-ade9-1fc669794f8c",
+   "name": "transf.TCRva24J18",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "12826994-8502-4d40-aba8-8a1b209325b8",
+   "name": "transf.TIGIT",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "91beddad-819c-4291-9a4b-5a869d335616",
+   "name": ".ri",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/de/25/de25763831fc65aca5638870aca507bb66915f394b9c96d67448252e9c72db2a",
+ "relation": {
+  "kind": "Relation",
+  "id": "52539518-7fba-469a-bbfc-248550b4fc09"
+ },
+ "size": 578507928,
+ "storageSize": 578507928.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "CompositeRelation",
+   "id": "80a972e0-3421-45b6-9b38-b0ff2e61c35c",
+   "joinOperators": [
+    {
+     "kind": "JoinOperator",
+     "joinType": "leftOuter",
+     "leftPair": {
+      "kind": "ColumnPair",
+      "lColumns": [
+       "filename",
+       "event_id"
+      ],
+      "rColumns": [
+       "autogating_dead.filename",
+       "autogating_dead.event_id"
+      ]
+     },
+     "rightRelation": {
+      "kind": "SimpleRelation",
+      "id": "b5f857ff49f109694bbb5ea516594d25b6b0d45a55280001b3c99f4fcdee6a6d",
+      "index": 9
+     }
+    }
+   ],
+   "mainRelation": {
+    "kind": "CompositeRelation",
+    "id": "dddfee25-fe1e-4eec-8f4e-fe4b8e004482",
+    "joinOperators": [
+     {
+      "kind": "JoinOperator",
+      "joinType": "leftOuter",
+      "leftPair": {
+       "kind": "ColumnPair",
+       "lColumns": [
+        "filename",
+        "event_id"
+       ],
+       "rColumns": [
+        "autogating_single.filename",
+        "autogating_single.event_id"
+       ]
+      },
+      "rightRelation": {
+       "kind": "SimpleRelation",
+       "id": "cdadfeca293d00fe3569bc426ff99107609253549a412ee642ab9dfc483e6b0b",
+       "index": 8
+      }
+     }
+    ],
+    "mainRelation": {
+     "kind": "CompositeRelation",
+     "id": "99351d0b-dce3-4e49-84f4-20f96c33f0e6",
+     "joinOperators": [
+      {
+       "kind": "JoinOperator",
+       "joinType": "leftOuter",
+       "leftPair": {
+        "kind": "ColumnPair",
+        "lColumns": [
+         "filename",
+         "Time",
+         "event_id"
+        ],
+        "rColumns": [
+         "filename",
+         "Time",
+         "event_id"
+        ]
+       },
+       "rightRelation": {
+        "kind": "RenameRelation",
+        "id": "40df7b26-79b7-47b4-aa6b-d85502230f26",
+        "relation": {
+         "kind": "CompositeRelation",
+         "id": "b5d51165-c58f-4e4f-8b92-a289f19655e7",
+         "joinOperators": [
+          {
+           "kind": "JoinOperator",
+           "joinType": "leftOuter",
+           "leftPair": {
+            "kind": "ColumnPair",
+            "lColumns": [
+             ".ci"
+            ],
+            "rColumns": [
+             "bfe4bc7faf0ce454726411af2fbc1c0e12c3a5ba72bcc9c8b3053f7ee087aec6._rids"
+            ]
+           },
+           "rightRelation": {
+            "kind": "SimpleRelation",
+            "id": "bfe4bc7faf0ce454726411af2fbc1c0e12c3a5ba72bcc9c8b3053f7ee087aec6",
+            "index": 7
+           }
+          }
+         ],
+         "mainRelation": {
+          "kind": "SimpleRelation",
+          "id": "853f9a029834b0e9363e33e5b72a18a34591114533b5329b59fa94d3b53609d4",
+          "index": 6
+         }
+        },
+        "inNames": [
+         "qc.QC_flag",
+         ".ci",
+         "853f9a029834b0e9363e33e5b72a18a34591114533b5329b59fa94d3b53609d4._rids",
+         "853f9a029834b0e9363e33e5b72a18a34591114533b5329b59fa94d3b53609d4.tlbId",
+         "filename",
+         "Time",
+         "event_id",
+         "bfe4bc7faf0ce454726411af2fbc1c0e12c3a5ba72bcc9c8b3053f7ee087aec6._rids",
+         "bfe4bc7faf0ce454726411af2fbc1c0e12c3a5ba72bcc9c8b3053f7ee087aec6.tlbId",
+         "filename",
+         "Time",
+         "event_id"
+        ],
+        "outNames": [
+         "qc.QC_flag",
+         ".ci",
+         "853f9a029834b0e9363e33e5b72a18a34591114533b5329b59fa94d3b53609d4._rids",
+         "853f9a029834b0e9363e33e5b72a18a34591114533b5329b59fa94d3b53609d4.tlbId",
+         "filename",
+         "Time",
+         "event_id",
+         "bfe4bc7faf0ce454726411af2fbc1c0e12c3a5ba72bcc9c8b3053f7ee087aec6._rids",
+         "bfe4bc7faf0ce454726411af2fbc1c0e12c3a5ba72bcc9c8b3053f7ee087aec6.tlbId",
+         "qc..filename",
+         "qc..Time",
+         "qc..event_id"
+        ]
+       }
+      }
+     ],
+     "mainRelation": {
+      "kind": "CompositeRelation",
+      "id": "41e24525-3ab9-45c3-a4d7-40541d75e723",
+      "joinOperators": [
+       {
+        "kind": "JoinOperator",
+        "joinType": "leftOuter",
+        "leftPair": {
+         "kind": "ColumnPair",
+         "lColumns": [
+          "filename",
+          "event_id",
+          "js0.antigen",
+          "fcs.variable"
+         ],
+         "rColumns": [
+          "filename",
+          "event_id",
+          "js0.antigen",
+          "fcs.variable"
+         ]
+        },
+        "rightRelation": {
+         "kind": "RenameRelation",
+         "id": "3c02ee62-d037-4501-aacb-c15860845448",
+         "relation": {
+          "kind": "CompositeRelation",
+          "id": "871cfff0-85d9-4121-a637-8deec137646b",
+          "joinOperators": [
+           {
+            "kind": "JoinOperator",
+            "joinType": "leftOuter",
+            "leftPair": {
+             "kind": "ColumnPair",
+             "lColumns": [
+              ".ri"
+             ],
+             "rColumns": [
+              "828c69fcba55a19d24180948511878439e4232838c06d89b4dd355d8aeb4769c._rids"
+             ]
+            },
+            "rightRelation": {
+             "kind": "SimpleRelation",
+             "id": "828c69fcba55a19d24180948511878439e4232838c06d89b4dd355d8aeb4769c",
+             "index": 5
+            }
+           }
+          ],
+          "mainRelation": {
+           "kind": "CompositeRelation",
+           "id": "e8df8498-e309-4168-91f9-d98ae19ec3c9",
+           "joinOperators": [
+            {
+             "kind": "JoinOperator",
+             "joinType": "leftOuter",
+             "leftPair": {
+              "kind": "ColumnPair",
+              "lColumns": [
+               ".ci"
+              ],
+              "rColumns": [
+               "e8eca4ee0adb1fa20480a4e1aa5f20ae87515de6c07a3b6b13fdd72a257413a7._rids"
+              ]
+             },
+             "rightRelation": {
+              "kind": "SimpleRelation",
+              "id": "e8eca4ee0adb1fa20480a4e1aa5f20ae87515de6c07a3b6b13fdd72a257413a7",
+              "index": 4
+             }
+            }
+           ],
+           "mainRelation": {
+            "kind": "SimpleRelation",
+            "id": "4b26636254d7f05549ff7c3685b72c6b70aada44d545a4a5dfe1046b830a67f5",
+            "index": 3
+           }
+          }
+         },
+         "inNames": [
+          ".ci",
+          ".ri",
+          "logicle.value",
+          "4b26636254d7f05549ff7c3685b72c6b70aada44d545a4a5dfe1046b830a67f5._rids",
+          "4b26636254d7f05549ff7c3685b72c6b70aada44d545a4a5dfe1046b830a67f5.tlbId",
+          "filename",
+          "event_id",
+          "e8eca4ee0adb1fa20480a4e1aa5f20ae87515de6c07a3b6b13fdd72a257413a7._rids",
+          "e8eca4ee0adb1fa20480a4e1aa5f20ae87515de6c07a3b6b13fdd72a257413a7.tlbId",
+          "js0.antigen",
+          "fcs.variable",
+          "828c69fcba55a19d24180948511878439e4232838c06d89b4dd355d8aeb4769c._rids",
+          "828c69fcba55a19d24180948511878439e4232838c06d89b4dd355d8aeb4769c.tlbId",
+          "filename",
+          "event_id",
+          "js0.antigen",
+          "fcs.variable"
+         ],
+         "outNames": [
+          ".ci",
+          ".ri",
+          "logicle.value",
+          "4b26636254d7f05549ff7c3685b72c6b70aada44d545a4a5dfe1046b830a67f5._rids",
+          "4b26636254d7f05549ff7c3685b72c6b70aada44d545a4a5dfe1046b830a67f5.tlbId",
+          "filename",
+          "event_id",
+          "e8eca4ee0adb1fa20480a4e1aa5f20ae87515de6c07a3b6b13fdd72a257413a7._rids",
+          "e8eca4ee0adb1fa20480a4e1aa5f20ae87515de6c07a3b6b13fdd72a257413a7.tlbId",
+          "js0.antigen",
+          "fcs.variable",
+          "828c69fcba55a19d24180948511878439e4232838c06d89b4dd355d8aeb4769c._rids",
+          "828c69fcba55a19d24180948511878439e4232838c06d89b4dd355d8aeb4769c.tlbId",
+          "logicle..filename",
+          "logicle..event_id",
+          "logicle..antigen",
+          "logicle..variable"
+         ]
+        }
+       }
+      ],
+      "mainRelation": {
+       "kind": "CompositeRelation",
+       "id": "fa558044-620f-412b-8eae-e35cbe3a0bf1",
+       "joinOperators": [
+        {
+         "kind": "JoinOperator",
+         "joinType": "r.o.f",
+         "leftPair": {
+          "kind": "ColumnPair",
+          "lColumns": [
+           "fcs.variable"
+          ],
+          "rColumns": [
+           "js0.fcs_colname"
+          ]
+         },
+         "rightRelation": {
+          "kind": "RenameRelation",
+          "id": "c7f6e4d7-c09a-44ef-9e35-32f66f6212dc",
+          "relation": {
+           "kind": "RenameRelation",
+           "id": "9d6e1556-5625-4eeb-9035-36d9e45f3e6e",
+           "relation": {
+            "kind": "SimpleRelation",
+            "id": "e976b1c555e77204404daa538239adde79e1b593b3c789fd13ca449b05d6adfb",
+            "index": 2
+           },
+           "inNames": [
+            "...1",
+            ".ci",
+            "fcs_colname",
+            "antigen",
+            "marker_class",
+            "e976b1c555e77204404daa538239adde79e1b593b3c789fd13ca449b05d6adfb._rids"
+           ],
+           "outNames": [
+            "...1",
+            ".ci",
+            "fcs_colname",
+            "antigen",
+            "marker_class",
+            "rowId"
+           ]
+          },
+          "inNames": [
+           "...1",
+           ".ci",
+           "fcs_colname",
+           "antigen",
+           "marker_class",
+           "rowId"
+          ],
+          "outNames": [
+           "js0....1",
+           "js0..ci",
+           "js0.fcs_colname",
+           "js0.antigen",
+           "js0.marker_class",
+           "js0.rowId"
+          ]
+         }
+        }
+       ],
+       "mainRelation": {
+        "kind": "GatherRelation",
+        "id": "15fb501d-f17f-49e6-a954-e9c0e3e49256",
+        "relation": {
+         "kind": "CompositeRelation",
+         "id": "04e9e95e-9866-45b3-a58d-5bd2050caf1c",
+         "joinOperators": [
+          {
+           "kind": "JoinOperator",
+           "joinType": "leftOuter",
+           "leftPair": {
+            "kind": "ColumnPair",
+            "lColumns": [
+             "event_id"
+            ],
+            "rColumns": [
+             "event_id"
+            ]
+           },
+           "rightRelation": {
+            "kind": "SimpleRelation",
+            "id": "e54d951339de789cb686f6c7776a6940a091e1740bf3541355a8fa7a6899cc4b",
+            "index": 1
+           }
+          }
+         ],
+         "mainRelation": {
+          "kind": "SimpleRelation",
+          "id": "f404d454616346d12f7e7a47e8537150b5eddd72016a37770ed99845180567fe",
+          "index": 0
+         }
+        },
+        "names": [
+         "SSC-H",
+         "SSC-A",
+         "FSC-H",
+         "FSC-A",
+         "SSC-B-H",
+         "SSC-B-A",
+         "BUV395-A",
+         "BUV563-A",
+         "BUV615-A",
+         "BUV661-A",
+         "BUV805-A",
+         "BV421-A",
+         "StarBright V 440-A",
+         "Pacific Blue-A",
+         "BV510-A",
+         "cFluor V547-A",
+         "BV570-A",
+         "BV605-A",
+         "BV650-A",
+         "BV711-A",
+         "BV750-A",
+         "BV785-A",
+         "BB515-A",
+         "cFluor B532-A",
+         "BD H Real Blue 780-A",
+         "PE-A",
+         "PE-Dazzle594-A",
+         "PE-Fire 640-A",
+         "PE-Cy5-A",
+         "PE-Fire 700-A",
+         "cFluor BYG750-A",
+         "PE-Cy7-A",
+         "PE-Fire810-A",
+         "APC-A",
+         "Alexa Fluor 647-A",
+         "Spark NIR 685-A",
+         "R718-A",
+         "ViaDye Red--A",
+         "APC-Fire 750-A",
+         "cFluor R840-A",
+         "AF-A"
+        ],
+        "valueName": "fcs.value",
+        "variableName": "fcs.variable",
+        "valueType": "double",
+        "gatherType": ""
+       }
+      }
+     }
+    }
+   }
+  },
+  "colColumns": [
+   {
+    "kind": "Factor",
+    "name": "logicle..antigen",
+    "type": "string"
+   }
+  ],
+  "rowColumns": [
+   {
+    "kind": "Factor",
+    "name": "logicle..filename",
+    "type": "string"
+   },
+   {
+    "kind": "Factor",
+    "name": "logicle..event_id",
+    "type": "double"
+   }
+  ],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "logicle.value",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "",
+     "type": "string"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [],
+    "colors": [],
+    "preprocessors": []
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": [
+    {
+     "kind": "NamedFilter",
+     "logical": "and",
+     "not": false,
+     "filterExprs": [
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "pass",
+       "factor": {
+        "kind": "Factor",
+        "name": "qc.QC_flag",
+        "type": "string"
+       },
+       "preProcessors": []
+      }
+     ],
+     "meta": [],
+     "name": "qc.QC_flag"
+    },
+    {
+     "kind": "NamedFilter",
+     "logical": "and",
+     "not": false,
+     "filterExprs": [
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "1.0",
+       "factor": {
+        "kind": "Factor",
+        "name": "autogating_single._Gate",
+        "type": "double"
+       },
+       "preProcessors": []
+      }
+     ],
+     "meta": [],
+     "name": "autogating_single._Gate"
+    },
+    {
+     "kind": "NamedFilter",
+     "logical": "and",
+     "not": false,
+     "filterExprs": [
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "0",
+       "factor": {
+        "kind": "Factor",
+        "name": "autogating_dead._Gate",
+        "type": "double"
+       },
+       "preProcessors": []
+      }
+     ],
+     "meta": [],
+     "name": "autogating_dead._Gate"
+    }
+   ]
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "transf",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "Ungather",
+    "version": "1.0.0",
+    "operatorId": "0",
+    "operatorKind": "Operator",
+    "propertyValues": [
+     {
+      "kind": "PropertyValue",
+      "name": "Max factors",
+      "value": "200"
+     }
+    ],
+    "url": {
+     "kind": "Url",
+     "uri": ""
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [
+    {
+     "kind": "Pair",
+     "key": "cpu",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "ram",
+     "value": "10000000000"
+    },
+    {
+     "kind": "Pair",
+     "key": "cpu-shares",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "tercen.collect.stats",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "debug",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "preferred.run.ctx",
+     "value": ""
+    }
+   ],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

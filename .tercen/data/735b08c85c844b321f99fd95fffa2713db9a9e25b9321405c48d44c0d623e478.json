@@ -1,0 +1,374 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "735b08c85c844b321f99fd95fffa2713db9a9e25b9321405c48d44c0d623e478",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "c57a1690-b571-11f0-9512-ad1055949642",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "735b08c85c844b321f99fd95fffa2713db9a9e25b9321405c48d44c0d623e478"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 4000000,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "15041fbb-445f-4467-9230-a8a880fc277f",
+   "name": "umap.umap.1",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "20ac1a44-2432-45c0-8234-16886d855704",
+   "name": "umap.umap.2",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "63964e23-c969-44d3-8f87-0dde4f340672",
+   "name": ".ci",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/73/5b/735b08c85c844b321f99fd95fffa2713db9a9e25b9321405c48d44c0d623e478",
+ "relation": {
+  "kind": "Relation",
+  "id": "ccac432b-b762-42ef-8511-6d74a3184529"
+ },
+ "size": 0,
+ "storageSize": 66510912.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "RenameRelation",
+   "id": "5b8768c9-7964-498f-bea4-a84318d4f871",
+   "relation": {
+    "kind": "CompositeRelation",
+    "id": "8fb723d3-6b75-4209-9464-61a967ddb030",
+    "joinOperators": [
+     {
+      "kind": "JoinOperator",
+      "joinType": "leftOuter",
+      "leftPair": {
+       "kind": "ColumnPair",
+       "lColumns": [
+        ".ri"
+       ],
+       "rColumns": [
+        "7a859f1689880db0814a8b897d140a5c748b7aa4ed1536444886637cdbea779e._rids"
+       ]
+      },
+      "rightRelation": {
+       "kind": "SimpleRelation",
+       "id": "7a859f1689880db0814a8b897d140a5c748b7aa4ed1536444886637cdbea779e",
+       "index": 2
+      }
+     }
+    ],
+    "mainRelation": {
+     "kind": "CompositeRelation",
+     "id": "46450eb0-a37b-44d5-a028-06f7fc36c052",
+     "joinOperators": [
+      {
+       "kind": "JoinOperator",
+       "joinType": "leftOuter",
+       "leftPair": {
+        "kind": "ColumnPair",
+        "lColumns": [
+         ".ci"
+        ],
+        "rColumns": [
+         "badbd0d16faa3ba69dd6e135fc0f463fc1f736763d4c75aa77191d244819bcd1._rids"
+        ]
+       },
+       "rightRelation": {
+        "kind": "SimpleRelation",
+        "id": "badbd0d16faa3ba69dd6e135fc0f463fc1f736763d4c75aa77191d244819bcd1",
+        "index": 1
+       }
+      }
+     ],
+     "mainRelation": {
+      "kind": "SimpleRelation",
+      "id": "9363f3f2a071e5254eadaa1bd3434ca18ac6e2ccf549cdba29da8b10b33f375e",
+      "index": 0
+     }
+    }
+   },
+   "inNames": [
+    "logicle.identity",
+    ".ci",
+    ".ri",
+    "9363f3f2a071e5254eadaa1bd3434ca18ac6e2ccf549cdba29da8b10b33f375e._rids",
+    "9363f3f2a071e5254eadaa1bd3434ca18ac6e2ccf549cdba29da8b10b33f375e.tlbId",
+    "filename",
+    "event_id",
+    "badbd0d16faa3ba69dd6e135fc0f463fc1f736763d4c75aa77191d244819bcd1._rids",
+    "badbd0d16faa3ba69dd6e135fc0f463fc1f736763d4c75aa77191d244819bcd1.tlbId",
+    "js0.antigen",
+    "channel_description",
+    "js0.marker_class",
+    "7a859f1689880db0814a8b897d140a5c748b7aa4ed1536444886637cdbea779e._rids",
+    "7a859f1689880db0814a8b897d140a5c748b7aa4ed1536444886637cdbea779e.tlbId",
+    "filename",
+    "event_id",
+    "js0.antigen",
+    "channel_description",
+    "js0.marker_class"
+   ],
+   "outNames": [
+    "logicle.identity",
+    ".ci",
+    ".ri",
+    "9363f3f2a071e5254eadaa1bd3434ca18ac6e2ccf549cdba29da8b10b33f375e._rids",
+    "9363f3f2a071e5254eadaa1bd3434ca18ac6e2ccf549cdba29da8b10b33f375e.tlbId",
+    "filename",
+    "event_id",
+    "badbd0d16faa3ba69dd6e135fc0f463fc1f736763d4c75aa77191d244819bcd1._rids",
+    "badbd0d16faa3ba69dd6e135fc0f463fc1f736763d4c75aa77191d244819bcd1.tlbId",
+    "js0.antigen",
+    "channel_description",
+    "js0.marker_class",
+    "7a859f1689880db0814a8b897d140a5c748b7aa4ed1536444886637cdbea779e._rids",
+    "7a859f1689880db0814a8b897d140a5c748b7aa4ed1536444886637cdbea779e.tlbId",
+    "logicle..filename",
+    "logicle..event_id",
+    "logicle..antigen",
+    "logicle..channel_description",
+    "logicle..marker_class"
+   ]
+  },
+  "colColumns": [
+   {
+    "kind": "Factor",
+    "name": "logicle..event_id",
+    "type": "double"
+   }
+  ],
+  "rowColumns": [
+   {
+    "kind": "Factor",
+    "name": "logicle..antigen",
+    "type": "string"
+   },
+   {
+    "kind": "Factor",
+    "name": "logicle..channel_description",
+    "type": "string"
+   },
+   {
+    "kind": "Factor",
+    "name": "logicle..marker_class",
+    "type": "string"
+   }
+  ],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "logicle.identity",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "",
+     "type": "string"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [],
+    "colors": [],
+    "preprocessors": []
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": [
+    {
+     "kind": "NamedFilter",
+     "logical": "and",
+     "not": false,
+     "filterExprs": [
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "type",
+       "factor": {
+        "kind": "Factor",
+        "name": "logicle..marker_class",
+        "type": "string"
+       },
+       "preProcessors": []
+      }
+     ],
+     "meta": [],
+     "name": "Keep only type"
+    }
+   ]
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "umap",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "UMAP",
+    "version": "1.2.5",
+    "operatorId": "6",
+    "operatorKind": "ROperator",
+    "propertyValues": [
+     {
+      "kind": "PropertyValue",
+      "name": "init",
+      "value": "spectral"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "scale",
+      "value": "none"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "n_neighbors",
+      "value": "15"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "spread",
+      "value": "1"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "min_dist",
+      "value": "0.01"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "pca",
+      "value": "-1"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "prop.train",
+      "value": "0.5"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "seed",
+      "value": "5024"
+     }
+    ],
+    "url": {
+     "kind": "Url",
+     "uri": "https://github.com/tercen/umap_operator"
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [
+    {
+     "kind": "Pair",
+     "key": "cpu",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "ram",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "cpu-shares",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "tercen.collect.stats",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "debug",
+     "value": "false"
+    }
+   ],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

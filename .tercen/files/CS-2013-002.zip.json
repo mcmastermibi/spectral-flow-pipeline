@@ -1,0 +1,43 @@
+{
+ "kind": "FileDocument",
+ "id": "CS-2013-002.zip",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "CS-2013-002.zip",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "dataUri": "lfs/1c/7a/1ee97d35a1e673e6fa1a734ac8de626373e2078c2068b53d8b2c103f9941",
+ "metadata": {
+  "kind": "FileMetadata",
+  "contentType": "",
+  "cacheControl": "",
+  "contentEncoding": "",
+  "contentLanguage": "",
+  "md5Hash": ""
+ },
+ "size": 499504184,
+ "storageSize": 499504184.0
+}

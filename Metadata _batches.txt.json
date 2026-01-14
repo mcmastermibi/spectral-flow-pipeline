@@ -1,0 +1,112 @@
+{
+ "kind": "TableSchema",
+ "id": "ec73f77aae55177e053580fd655f3e7942b903b604c60d3952cf4d2223f3495d",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "Metadata _batches.txt",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "ec73f77aae55177e053580fd655f3e7942b903b604c60d3952cf4d2223f3495d"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 3,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "05fa5980-12d1-4c87-ba69-34537e5e352a",
+   "name": "FCS_name",
+   "type": "string",
+   "nRows": 3,
+   "size": 105,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "7cff2a17-7d8f-48f9-aed0-2305d3576a67",
+   "name": "Patient.id",
+   "type": "string",
+   "nRows": 3,
+   "size": 30,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "792474e9-aa7b-4709-8304-80b105024225",
+   "name": "Batch",
+   "type": "string",
+   "nRows": 3,
+   "size": 12,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "da7e0f69-d318-42ad-a4dd-59535018aaba",
+   "name": "Condition",
+   "type": "string",
+   "nRows": 3,
+   "size": 24,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/ec/73/ec73f77aae55177e053580fd655f3e7942b903b604c60d3952cf4d2223f3495d",
+ "relation": {
+  "kind": "Relation",
+  "id": "e719b394-822d-4fa2-ad63-fc865da8af78"
+ },
+ "size": 656,
+ "storageSize": 656.0
+}

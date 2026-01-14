@@ -1,0 +1,43 @@
+{
+ "kind": "FileDocument",
+ "id": "CS-1001-007-12M.zip",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "CS-1001-007-12M.zip",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "dataUri": "lfs/ff/eb/e7f9d008a640a1a3eaa28ffc135afa075ac3a2d497446a1dd234ef79ee77",
+ "metadata": {
+  "kind": "FileMetadata",
+  "contentType": "",
+  "cacheControl": "",
+  "contentEncoding": "",
+  "contentLanguage": "",
+  "md5Hash": ""
+ },
+ "size": 162512786,
+ "storageSize": 162512786.0
+}

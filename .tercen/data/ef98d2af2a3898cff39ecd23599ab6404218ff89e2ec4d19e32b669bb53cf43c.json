@@ -1,0 +1,112 @@
+{
+ "kind": "TableSchema",
+ "id": "ef98d2af2a3898cff39ecd23599ab6404218ff89e2ec4d19e32b669bb53cf43c",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "CYTOSHRINK_normalized_file_metadata.csv",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "ef98d2af2a3898cff39ecd23599ab6404218ff89e2ec4d19e32b669bb53cf43c"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "59",
+ "nRows": 80,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "ac80c6a0-bfab-45f9-91fd-acca3df2459f",
+   "name": "filename",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "351174b8-3056-4ab8-a4f0-0afb0726e412",
+   "name": "type",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "9203f19b-687e-49b7-b38f-324bef7da15a",
+   "name": "patient_id",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "918c4df4-1f47-4fbf-91e0-d7cb1dc37e9d",
+   "name": "Condition",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/ef/98/ef98d2af2a3898cff39ecd23599ab6404218ff89e2ec4d19e32b669bb53cf43c",
+ "relation": {
+  "kind": "Relation",
+  "id": "95ed5133-8dee-4323-be25-8d44b50bdbb2"
+ },
+ "size": 0,
+ "storageSize": 7768.0
+}

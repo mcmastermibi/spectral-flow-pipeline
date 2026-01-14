@@ -1,0 +1,486 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "d9edfbe52423ec445c006d5eac7bc42be496cca4c179a8599b2b75c6ca715d0e",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "79d49e60-d04a-11f0-aede-eb6357c0845a",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "d9edfbe52423ec445c006d5eac7bc42be496cca4c179a8599b2b75c6ca715d0e"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 2950000,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "91575074-31df-4429-a81e-43607ce05d24",
+   "name": "umap.umap.1",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "167f1ca0-cf7e-45e9-8dc8-ef19269db2db",
+   "name": "umap.umap.2",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "92f4843a-6bbd-42a1-9753-cce6f7b56943",
+   "name": ".ci",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/d9/ed/d9edfbe52423ec445c006d5eac7bc42be496cca4c179a8599b2b75c6ca715d0e",
+ "relation": {
+  "kind": "Relation",
+  "id": "03249042-5f94-41df-8b67-eff1646a3e04"
+ },
+ "size": 0,
+ "storageSize": 44583232.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "RenameRelation",
+   "id": "435e7e10-5e5e-4492-ae69-bfd2bcd043e5",
+   "relation": {
+    "kind": "CompositeRelation",
+    "id": "b52ea72e-77e0-41a5-a15f-de6054bc79f5",
+    "joinOperators": [
+     {
+      "kind": "JoinOperator",
+      "joinType": "leftOuter",
+      "leftPair": {
+       "kind": "ColumnPair",
+       "lColumns": [
+        ".ri"
+       ],
+       "rColumns": [
+        "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e._rids"
+       ]
+      },
+      "rightRelation": {
+       "kind": "SimpleRelation",
+       "id": "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e",
+       "index": 2
+      }
+     }
+    ],
+    "mainRelation": {
+     "kind": "CompositeRelation",
+     "id": "e6b627f1-b2f9-4ba4-9018-cf94a4b50ec2",
+     "joinOperators": [
+      {
+       "kind": "JoinOperator",
+       "joinType": "leftOuter",
+       "leftPair": {
+        "kind": "ColumnPair",
+        "lColumns": [
+         ".ci"
+        ],
+        "rColumns": [
+         "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940._rids"
+        ]
+       },
+       "rightRelation": {
+        "kind": "SimpleRelation",
+        "id": "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940",
+        "index": 1
+       }
+      }
+     ],
+     "mainRelation": {
+      "kind": "SimpleRelation",
+      "id": "017013a325b13997f0be1b039e7da98c4834a9e91960daa7f0bb6380df531bbf",
+      "index": 0
+     }
+    }
+   },
+   "inNames": [
+    "scale.scaled_value",
+    ".ri",
+    ".ci",
+    "017013a325b13997f0be1b039e7da98c4834a9e91960daa7f0bb6380df531bbf._rids",
+    "017013a325b13997f0be1b039e7da98c4834a9e91960daa7f0bb6380df531bbf.tlbId",
+    "ds4..filename",
+    "ds4..event_id",
+    "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940._rids",
+    "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940.tlbId",
+    "ds4..antigen",
+    "ds4..fcs_colname",
+    "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e._rids",
+    "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e.tlbId",
+    "ds4..filename",
+    "ds4..event_id",
+    "ds4..antigen",
+    "ds4..fcs_colname"
+   ],
+   "outNames": [
+    "scale.scaled_value",
+    ".ri",
+    ".ci",
+    "017013a325b13997f0be1b039e7da98c4834a9e91960daa7f0bb6380df531bbf._rids",
+    "017013a325b13997f0be1b039e7da98c4834a9e91960daa7f0bb6380df531bbf.tlbId",
+    "ds4..filename",
+    "ds4..event_id",
+    "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940._rids",
+    "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940.tlbId",
+    "ds4..antigen",
+    "ds4..fcs_colname",
+    "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e._rids",
+    "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e.tlbId",
+    "scale..filename",
+    "scale..event_id",
+    "scale..antigen",
+    "scale..fcs_colname"
+   ]
+  },
+  "colColumns": [
+   {
+    "kind": "Factor",
+    "name": "scale..filename",
+    "type": "string"
+   },
+   {
+    "kind": "Factor",
+    "name": "scale..event_id",
+    "type": "double"
+   }
+  ],
+  "rowColumns": [
+   {
+    "kind": "Factor",
+    "name": "scale..antigen",
+    "type": "string"
+   }
+  ],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "scale.scaled_value",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "",
+     "type": "string"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [],
+    "colors": [],
+    "preprocessors": []
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": [
+    {
+     "kind": "NamedFilter",
+     "logical": "or",
+     "not": false,
+     "filterExprs": [
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "CCR7",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "TCRgd",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "HLA-DR",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "CD8",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "CD56",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "CD45RA",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "CD4",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "CD3",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "CD27",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "CD25",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "CD19",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "CD16",
+       "factor": {
+        "kind": "Factor",
+        "name": "scale..antigen",
+        "type": "string"
+       },
+       "preProcessors": []
+      }
+     ],
+     "meta": [],
+     "name": "Keep only"
+    }
+   ]
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "umap",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "UMAP",
+    "version": "1.2.5",
+    "operatorId": "19",
+    "operatorKind": "ROperator",
+    "propertyValues": [
+     {
+      "kind": "PropertyValue",
+      "name": "init",
+      "value": "spectral"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "scale",
+      "value": "none"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "n_neighbors",
+      "value": "15"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "spread",
+      "value": "1"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "min_dist",
+      "value": "0.01"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "pca",
+      "value": "-1"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "prop.train",
+      "value": "0.1"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "seed",
+      "value": "5024"
+     }
+    ],
+    "url": {
+     "kind": "Url",
+     "uri": "https://github.com/tercen/umap_operator"
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [
+    {
+     "kind": "Pair",
+     "key": "cpu",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "ram",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "cpu-shares",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "tercen.collect.stats",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "debug",
+     "value": "false"
+    }
+   ],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

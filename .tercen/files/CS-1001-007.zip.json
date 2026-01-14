@@ -1,0 +1,43 @@
+{
+ "kind": "FileDocument",
+ "id": "CS-1001-007.zip",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "CS-1001-007.zip",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "dataUri": "lfs/14/21/32b0f3e0e35f19335b43d41f369c805aa06d361e434fcb342a3263434bbe",
+ "metadata": {
+  "kind": "FileMetadata",
+  "contentType": "",
+  "cacheControl": "",
+  "contentEncoding": "",
+  "contentLanguage": "",
+  "md5Hash": ""
+ },
+ "size": 532530004,
+ "storageSize": 532530004.0
+}

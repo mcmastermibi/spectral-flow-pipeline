@@ -1,0 +1,305 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "7fd10e02203738f1942950318f51799baa0dd1d74d449c367d5fa0ecb527a175",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "aa262ec0-d99c-11f0-aede-eb6357c0845a",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "7fd10e02203738f1942950318f51799baa0dd1d74d449c367d5fa0ecb527a175"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 2457000,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "6e2fb731-d9b3-47f3-aeb4-4b76ceae8605",
+   "name": ".ci",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "179d2bab-51b3-415c-8c7f-5a576e82db81",
+   "name": "ds7.flag",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/7f/d1/7fd10e02203738f1942950318f51799baa0dd1d74d449c367d5fa0ecb527a175",
+ "relation": {
+  "kind": "Relation",
+  "id": "ebf78746-11bb-4197-9814-fdd9bfaa00da"
+ },
+ "size": 0,
+ "storageSize": 1971528.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "RenameRelation",
+   "id": "8441ac2c-fe0a-4b4d-81f6-3e5b4324344a",
+   "relation": {
+    "kind": "CompositeRelation",
+    "id": "011a8d5e-59d9-4e48-9af7-65ff93104104",
+    "joinOperators": [
+     {
+      "kind": "JoinOperator",
+      "joinType": "leftOuter",
+      "leftPair": {
+       "kind": "ColumnPair",
+       "lColumns": [
+        ".ci"
+       ],
+       "rColumns": [
+        "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c._rids"
+       ]
+      },
+      "rightRelation": {
+       "kind": "SimpleRelation",
+       "id": "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c",
+       "index": 1
+      }
+     }
+    ],
+    "mainRelation": {
+     "kind": "SimpleRelation",
+     "id": "38149b096103cb1661de9286fd883afa6452850c2758ac0e7d909102a7841955",
+     "index": 0
+    }
+   },
+   "inNames": [
+    "scyan.Log_Prob",
+    ".ci",
+    ".id1",
+    "38149b096103cb1661de9286fd883afa6452850c2758ac0e7d909102a7841955._rids",
+    "38149b096103cb1661de9286fd883afa6452850c2758ac0e7d909102a7841955.tlbId",
+    "scale..event_id",
+    "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c._rids",
+    "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c.tlbId",
+    "scale..event_id"
+   ],
+   "outNames": [
+    "scyan.Log_Prob",
+    ".ci",
+    ".id1",
+    "38149b096103cb1661de9286fd883afa6452850c2758ac0e7d909102a7841955._rids",
+    "38149b096103cb1661de9286fd883afa6452850c2758ac0e7d909102a7841955.tlbId",
+    "scale..event_id",
+    "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c._rids",
+    "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c.tlbId",
+    "scyan..event_id"
+   ]
+  },
+  "colColumns": [
+   {
+    "kind": "Factor",
+    "name": "scyan..event_id",
+    "type": "double"
+   }
+  ],
+  "rowColumns": [],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "scyan.Log_Prob",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "",
+     "type": "string"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [],
+    "colors": [],
+    "preprocessors": []
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": []
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "ds7",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "Flag Values",
+    "version": "0.4.0",
+    "operatorId": "66",
+    "operatorKind": "ROperator",
+    "propertyValues": [
+     {
+      "kind": "PropertyValue",
+      "name": "type",
+      "value": "numeric"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "comparison",
+      "value": "less_or_equal"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "value",
+      "value": "-50"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "flag.name",
+      "value": "flag"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "pass.flag",
+      "value": "<=-50"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "fail.flag",
+      "value": ">-50"
+     }
+    ],
+    "url": {
+     "kind": "Url",
+     "uri": "https://github.com/tercen/flag_operator"
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "https://tercen.com/_ontology/tercen",
+     "ontologyVersion": "0.0.1",
+     "inputSpecs": [
+      {
+       "kind": "CrosstabSpec",
+       "metaFactors": [
+        {
+         "kind": "MetaFactor",
+         "name": "Text Values",
+         "type": "",
+         "description": "Values to flag, if they are textual.",
+         "ontologyMapping": "variable",
+         "crosstabMapping": "row",
+         "cardinality": "0..n",
+         "factors": []
+        }
+       ],
+       "axis": [
+        {
+         "kind": "AxisSpec",
+         "metaFactors": [
+          {
+           "kind": "MetaFactor",
+           "name": "Numeric Values",
+           "type": "numeric",
+           "description": "Values to flag, if they are numeric.",
+           "ontologyMapping": "measurement",
+           "crosstabMapping": "y",
+           "cardinality": "0..1",
+           "factors": []
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "outputSpecs": []
+    }
+   },
+   "environment": [
+    {
+     "kind": "Pair",
+     "key": "cpu",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "ram",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "cpu-shares",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "tercen.collect.stats",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "debug",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "preferred.run.ctx",
+     "value": ""
+    }
+   ],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "kind": "TableSchema",
+ "id": "790aa57cd66b7b1c384b16efc59b47abec0bd80c4358c025acf3b924a76c1504",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "Channel-Descriptions-CS-1019-005.zip-10_08_25-21_03_31",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "790aa57cd66b7b1c384b16efc59b47abec0bd80c4358c025acf3b924a76c1504"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "39",
+ "nRows": 41,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "2dea6d77-af79-419e-a326-b47fbb5997f0",
+   "name": "channel_name",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "476777fa-2a36-404c-8576-84f4b31ae3be",
+   "name": "channel_description",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "b0807506-8c16-46c7-a4b3-5ad18a863906",
+   "name": "channel_id",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/79/0a/790aa57cd66b7b1c384b16efc59b47abec0bd80c4358c025acf3b924a76c1504",
+ "relation": {
+  "kind": "Relation",
+  "id": "0ede88f9-dee0-44d2-ac23-387d6a8b30a6"
+ },
+ "size": 1936,
+ "storageSize": 1936.0
+}

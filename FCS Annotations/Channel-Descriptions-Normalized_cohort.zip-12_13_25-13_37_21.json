@@ -1,0 +1,112 @@
+{
+ "kind": "TableSchema",
+ "id": "f164357634f08ce1c0ff565288c0b73d3f8571f9f76368b0b7964dd94e8f22cd",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "Channel-Descriptions-Normalized_cohort.zip-12_13_25-13_37_21",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "f164357634f08ce1c0ff565288c0b73d3f8571f9f76368b0b7964dd94e8f22cd"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "39",
+ "nRows": 42,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "ecca9ca3-1cc3-48a9-b5c2-5743565d84c8",
+   "name": "channel_name",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "2c82e6f4-18d0-4fdd-9c24-ebca67cdb349",
+   "name": "channel_description",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "71ac2b44-9ce5-43ac-865f-b9b558fcf3e2",
+   "name": "channel_name_description",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d3b1e677-aa17-4cd7-a0a3-26c4e97f8a02",
+   "name": "channel_id",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/f1/64/f164357634f08ce1c0ff565288c0b73d3f8571f9f76368b0b7964dd94e8f22cd",
+ "relation": {
+  "kind": "Relation",
+  "id": "bbf72220-33a3-44a8-89a0-ea1a63d0b49f"
+ },
+ "size": 0,
+ "storageSize": 3072.0
+}

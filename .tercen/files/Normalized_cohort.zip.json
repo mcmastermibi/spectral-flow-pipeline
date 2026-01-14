@@ -1,0 +1,43 @@
+{
+ "kind": "FileDocument",
+ "id": "Normalized_cohort.zip",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "Normalized_cohort.zip",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "dataUri": "lfs/11/24/3418c0b247d38411feabc60371aca7dfe504969938492c65f93fbf35a6c6",
+ "metadata": {
+  "kind": "FileMetadata",
+  "contentType": "",
+  "cacheControl": "",
+  "contentEncoding": "",
+  "contentLanguage": "",
+  "md5Hash": ""
+ },
+ "size": 0,
+ "storageSize": 845665184.0
+}

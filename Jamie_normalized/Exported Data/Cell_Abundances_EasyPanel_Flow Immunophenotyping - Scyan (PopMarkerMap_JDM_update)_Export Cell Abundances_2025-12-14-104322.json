@@ -1,0 +1,1408 @@
+{
+ "kind": "TableSchema",
+ "id": "e1a8a3e46f0fccaa19378b6dd9a10019737ba9851ef0303b33df0a0d19ca9dbc",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "Cell_Abundances_EasyPanel_Flow Immunophenotyping - Scyan (PopMarkerMap_JDM_update)_Export Cell Abundances_2025-12-14-104322",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "e1a8a3e46f0fccaa19378b6dd9a10019737ba9851ef0303b33df0a0d19ca9dbc"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "69",
+ "nRows": 26,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "2347e221-4c8b-41bc-afff-af98a3d047dd",
+   "name": "prop..Predicted_Population",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "1ee2a48d-7703-4d5b-95fd-b7a51a73e574",
+   "name": "Norm_Disease_CS-1001-001-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "ea118e68-bafd-4687-a668-186c5cd446f3",
+   "name": "Norm_Disease_CS-1001-001-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "de36cd76-b499-4ca1-8b50-6da85c3ed43c",
+   "name": "Norm_Disease_CS-1001-002-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "9441389c-63f3-4db5-85f4-3d96b13cd892",
+   "name": "Norm_Disease_CS-1001-002-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "93cb6cb6-85f2-4d7a-aafa-4956a94c234e",
+   "name": "Norm_Disease_CS-1001-003-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "915d3dc7-ede8-418a-a5fc-31cc82fc8196",
+   "name": "Norm_Disease_CS-1001-003-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "ce5f2bf0-5aaf-4619-8050-c237a6efdc27",
+   "name": "Norm_Disease_CS-1001-004-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "b2e7a1d7-0af4-4cb9-a0e5-622f11351c5e",
+   "name": "Norm_Disease_CS-1001-004-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "2a8baf01-f402-4aea-88f9-145e5ddb0ad3",
+   "name": "Norm_Disease_CS-1001-005-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "473e9fb7-7dca-4617-85a1-7e67fdef4651",
+   "name": "Norm_Disease_CS-1001-005-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "a15930bc-51cc-4f91-b61f-55d9e5091122",
+   "name": "Norm_Disease_CS-1001-008-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "b8681fb0-9b2b-4bf6-9370-ad37b10c1b94",
+   "name": "Norm_Disease_CS-1001-008-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "43f6240a-865c-4a26-8a03-fe06fe223555",
+   "name": "Norm_Disease_CS-1001-009-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "3d688bde-5d4a-4b67-9f48-4673a4ecb648",
+   "name": "Norm_Disease_CS-1001-010-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "bb669841-b858-461a-b841-3252fb1ec9b6",
+   "name": "Norm_Disease_CS-1001-010-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "1a5f32c8-3241-4a07-961a-00035e53dc6f",
+   "name": "Norm_Disease_CS-1001-011-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "262df6b0-207d-4a2f-81eb-3d03216b883b",
+   "name": "Norm_Disease_CS-1001-012-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d5e6444d-cf74-4440-836c-405306ae5161",
+   "name": "Norm_Disease_CS-1001-012-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "e909f570-0ea4-4a27-a82d-de5712766253",
+   "name": "Norm_Disease_CS-1001-013-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "9bc0bb61-129c-4af8-9131-3d55179f82a2",
+   "name": "Norm_Disease_CS-1001-013-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "b253366e-5fb2-4904-a912-976a8f56fcc7",
+   "name": "Norm_Disease_CS-1001-014-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "a694b363-a3db-474d-be9e-4ecdbfa159cb",
+   "name": "Norm_Disease_CS-1001-014-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "c6baa1bb-1895-45a6-a26b-a7ac1547917c",
+   "name": "Norm_Disease_CS-1001-016-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "5bbdd903-be1d-4998-9903-3fc3f60d2782",
+   "name": "Norm_Disease_CS-1001-017-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "be11d7cb-5cad-41c1-a843-1d28631f6393",
+   "name": "Norm_Disease_CS-1001-017-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "9b8d472c-1be7-4252-ac6f-46d5dc41fd8a",
+   "name": "Norm_Disease_CS-1001-018-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "ca57444d-5138-4448-953c-3faa06c74b6d",
+   "name": "Norm_Disease_CS-1001-018-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "06b6d598-6d46-4769-a122-f31095e33950",
+   "name": "Norm_Disease_CS-1001-019-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "c0a91908-d211-4729-822e-a1dd7c6fa638",
+   "name": "Norm_Disease_CS-1001-019-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "434f70dd-60c5-4b85-85e3-01045b1a8aad",
+   "name": "Norm_Disease_CS-1001-020-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "8cc2d768-ea99-47c2-b728-f3679f656e59",
+   "name": "Norm_Disease_CS-1001-020-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "08b68a64-a827-44d1-acab-fa35b3492312",
+   "name": "Norm_Disease_CS-1001-021-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d84887f5-1d1b-4808-91a9-e69725b0cb22",
+   "name": "Norm_Disease_CS-1001-022-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "27734d1a-9f8e-45a8-8a2b-c105816970e1",
+   "name": "Norm_Disease_CS-1001-022-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "7e586b00-85cb-47b1-ad57-c1c50cfcc9ff",
+   "name": "Norm_Disease_CS-1001-024-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "991f4d1d-f46e-4903-85e1-fa6cc36de8e9",
+   "name": "Norm_Disease_CS-1001-024-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d46940f5-a1c9-4315-a20e-f8fb72471d84",
+   "name": "Norm_Disease_CS-1010-001-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "571f4456-3915-48a3-8e82-ad427ecde142",
+   "name": "Norm_Disease_CS-1010-002-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "80b46a81-3bda-4f43-bf0c-736ba8596d69",
+   "name": "Norm_Disease_CS-1010-002-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "529203a0-2592-4754-b2bd-284c792fa428",
+   "name": "Norm_Disease_CS-1010-003-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "006dae7e-1da9-4718-b5d9-f7277f6e690c",
+   "name": "Norm_Disease_CS-1010-003-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "9243b03a-79a3-4165-935f-c4030f62046f",
+   "name": "Norm_Disease_CS-1010-004-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "83104cd9-93b5-4f10-b59f-f749a3bcd695",
+   "name": "Norm_Disease_CS-1010-004-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "3415ba1c-4681-48ad-8c2a-e8837b7616b6",
+   "name": "Norm_Disease_CS-1010-005-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "f05af60d-874a-4a29-a706-63d74ef11744",
+   "name": "Norm_Disease_CS-1010-005-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "2fd9f667-f908-4294-ae13-5daf349e985c",
+   "name": "Norm_Disease_CS-1010-006-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d631df5e-71e4-4a1f-b733-aa81949f3851",
+   "name": "Norm_Disease_CS-1010-007-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "4eb32def-7f4e-4425-b973-a0f2fc85d82b",
+   "name": "Norm_Disease_CS-1019-001-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "f3bec17f-4a44-4cfe-b54e-8839b2633150",
+   "name": "Norm_Disease_CS-1019-001-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "f4e617fc-591d-45b9-91b2-dc260d464f51",
+   "name": "Norm_Disease_CS-1019-002-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "fabf26a7-d50c-4ff5-8262-1a88c8ed102c",
+   "name": "Norm_Disease_CS-1019-002-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "58428d1b-1b9c-4cc1-ad9f-00af722d0b85",
+   "name": "Norm_Disease_CS-1019-003-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "06443c37-87ea-4e7c-b7ff-0ab0a83bc2c4",
+   "name": "Norm_Disease_CS-1019-003-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "4da0d23f-0d0c-4374-a3df-533fbdb77948",
+   "name": "Norm_Disease_CS-1019-005-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d08c2334-4869-419d-9fef-1a52f0e7d774",
+   "name": "Norm_Disease_CS-1019-005-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "acfdecfc-cd14-48e6-9295-cbbbc6547bfb",
+   "name": "Norm_Disease_CS-1019-006-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d7226efb-9e16-40f3-8dc9-f8061e0b05bd",
+   "name": "Norm_Disease_CS-1019-008-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "a8e1a954-6055-40fe-9324-156d49f12be6",
+   "name": "Norm_Disease_CS-1019-008-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "9634896a-a8f4-445e-a769-d50ced9c1adb",
+   "name": "Norm_Disease_CS-1039-001-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "90967ead-0b15-448c-a9d5-d286d38972ed",
+   "name": "Norm_Disease_CS-1039-001-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "7095c984-ba49-4f98-81f9-acd3cd2238b3",
+   "name": "Norm_Disease_CS-1039-002-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "fbd84b4c-061f-4c49-a8f1-131babf8a3e7",
+   "name": "Norm_Disease_CS-1039-002-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "71b9bab6-3b1f-49ed-a48e-80d1ad7ab0e1",
+   "name": "Norm_Disease_CS-1039-003-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "12f71ecb-1018-4102-bc46-d762634fa7e2",
+   "name": "Norm_Disease_CS-1039-003-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "079e0781-738b-4071-aaee-65436768fbf0",
+   "name": "Norm_Disease_CS-1039-004-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "a1e2467c-5181-46e4-9f28-c29f9e1c426e",
+   "name": "Norm_Disease_CS-1039-004-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "b75564c3-9852-4a29-bfbf-109f85e98029",
+   "name": "Norm_Disease_CS-1039-005-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "cdc8223b-fcd0-4480-82e7-13fbaae64340",
+   "name": "Norm_Disease_CS-1039-005-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "198f442c-3d7b-4d32-be7c-9da008352dc0",
+   "name": "Norm_Disease_CS-1039-006-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "9f90bf75-fbee-4cf0-bf28-7f187252df6b",
+   "name": "Norm_Disease_CS-1039-006-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "b8084a8f-f3b0-4af1-97c8-9ebf16c60dc8",
+   "name": "Norm_Disease_CS-1039-007-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "9fc35684-3053-4c1a-a2ac-20694131cb53",
+   "name": "Norm_Disease_CS-1039-007-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "815da431-c048-47d3-bfd5-513d2cc78006",
+   "name": "Norm_Disease_CS-1039-008-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "64195fdf-b9bb-4fd8-ba91-443cc9bbc91c",
+   "name": "Norm_Disease_CS-1039-008-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "0480bc26-772a-47ad-94bb-4344f6c0f03a",
+   "name": "Norm_Disease_CS-2013-001-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "5339f626-9b6a-4b6c-86e0-b1f1e8b2a66d",
+   "name": "Norm_Disease_CS-2013-001-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "c7c57aa6-95f6-42e9-aae4-cee6422a833f",
+   "name": "Norm_Disease_CS-2013-002-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "7eb69e10-995a-4e9f-a17c-1b51224b3527",
+   "name": "Norm_Disease_CS-2013-002-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "fcc6e75a-d563-4ef3-9ae5-7f55ccb039b0",
+   "name": "Norm_Disease_CS-2013-003-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "ab399b7a-32e7-42fd-8154-90a0648e9203",
+   "name": "Norm_Disease_CS-2013-003-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "3bc72095-650f-47f4-8d12-75d6211a1729",
+   "name": "Norm_Disease_CS-2013-004-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "857c986a-bb53-4971-9b0b-20bc87cf5f24",
+   "name": "Norm_Disease_CS-2013-004-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "b8831fa4-b44a-4835-809b-c5fb7b03f035",
+   "name": "Norm_Disease_CS-2013-006-BL_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "b8565c8c-b8c5-4a90-acbf-8c8925da3b0a",
+   "name": "Norm_Disease_CS-2013-006-C2_CD45_QC.fcs",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/e1/a8/e1a8a3e46f0fccaa19378b6dd9a10019737ba9851ef0303b33df0a0d19ca9dbc",
+ "relation": {
+  "kind": "Relation",
+  "id": "400c64d3-5e25-455e-86e0-0da020e20961"
+ },
+ "size": 0,
+ "storageSize": 25640.0
+}

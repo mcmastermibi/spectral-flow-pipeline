@@ -1,0 +1,333 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "3ea9ae14726a4afa95633b39e4275b25e0f599969f8311f8939a28ef65bfe7d2",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "7c71300e-47c6-4186-8402-0faee9595ee7",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "3ea9ae14726a4afa95633b39e4275b25e0f599969f8311f8939a28ef65bfe7d2"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 30,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "1081cb84-ef4b-4090-9f97-918056b7cce6",
+   "name": "scyan.Predicted_Population",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "587a56db-8f57-49da-a773-bdda82b3994f",
+   "name": ".id2",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/3e/a9/3ea9ae14726a4afa95633b39e4275b25e0f599969f8311f8939a28ef65bfe7d2",
+ "relation": {
+  "kind": "Relation",
+  "id": "11e921e7-a2dd-4fad-9860-2a3a49443616"
+ },
+ "size": 0,
+ "storageSize": 856.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "RenameRelation",
+   "id": "e1897494-3314-4051-a545-e425e658250e",
+   "relation": {
+    "kind": "CompositeRelation",
+    "id": "bdc0f7d9-edac-4df3-8a50-7710636a704e",
+    "joinOperators": [
+     {
+      "kind": "JoinOperator",
+      "joinType": "leftOuter",
+      "leftPair": {
+       "kind": "ColumnPair",
+       "lColumns": [
+        ".ri"
+       ],
+       "rColumns": [
+        "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e._rids"
+       ]
+      },
+      "rightRelation": {
+       "kind": "SimpleRelation",
+       "id": "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e",
+       "index": 2
+      }
+     }
+    ],
+    "mainRelation": {
+     "kind": "CompositeRelation",
+     "id": "56f3234b-2500-44d4-bd68-e8aff890a7c8",
+     "joinOperators": [
+      {
+       "kind": "JoinOperator",
+       "joinType": "leftOuter",
+       "leftPair": {
+        "kind": "ColumnPair",
+        "lColumns": [
+         ".ci"
+        ],
+        "rColumns": [
+         "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940._rids"
+        ]
+       },
+       "rightRelation": {
+        "kind": "SimpleRelation",
+        "id": "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940",
+        "index": 1
+       }
+      }
+     ],
+     "mainRelation": {
+      "kind": "SimpleRelation",
+      "id": "017013a325b13997f0be1b039e7da98c4834a9e91960daa7f0bb6380df531bbf",
+      "index": 0
+     }
+    }
+   },
+   "inNames": [
+    "scale.scaled_value",
+    ".ri",
+    ".ci",
+    "017013a325b13997f0be1b039e7da98c4834a9e91960daa7f0bb6380df531bbf._rids",
+    "017013a325b13997f0be1b039e7da98c4834a9e91960daa7f0bb6380df531bbf.tlbId",
+    "ds4..filename",
+    "ds4..event_id",
+    "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940._rids",
+    "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940.tlbId",
+    "ds4..antigen",
+    "ds4..fcs_colname",
+    "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e._rids",
+    "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e.tlbId",
+    "ds4..filename",
+    "ds4..event_id",
+    "ds4..antigen",
+    "ds4..fcs_colname"
+   ],
+   "outNames": [
+    "scale.scaled_value",
+    ".ri",
+    ".ci",
+    "017013a325b13997f0be1b039e7da98c4834a9e91960daa7f0bb6380df531bbf._rids",
+    "017013a325b13997f0be1b039e7da98c4834a9e91960daa7f0bb6380df531bbf.tlbId",
+    "ds4..filename",
+    "ds4..event_id",
+    "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940._rids",
+    "f018e8d70c760af2a2bfc8f5e84402e09f80ddc7e2eadb338956e01320a75940.tlbId",
+    "ds4..antigen",
+    "ds4..fcs_colname",
+    "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e._rids",
+    "e4571d9eaaa859b147f8b0e132d49420d0607fbd2ad9235b69f87aa6fde2b68e.tlbId",
+    "scale..filename",
+    "scale..event_id",
+    "scale..antigen",
+    "scale..fcs_colname"
+   ]
+  },
+  "colColumns": [
+   {
+    "kind": "Factor",
+    "name": "scale..event_id",
+    "type": "double"
+   }
+  ],
+  "rowColumns": [
+   {
+    "kind": "Factor",
+    "name": "scale..antigen",
+    "type": "string"
+   }
+  ],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "scale.scaled_value",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "",
+     "type": "string"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [],
+    "colors": [],
+    "preprocessors": []
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": []
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "scyan",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "Scyan",
+    "version": "0.1.6",
+    "operatorId": "64",
+    "operatorKind": "DockerOperator",
+    "propertyValues": [
+     {
+      "kind": "PropertyValue",
+      "name": "PriorSD",
+      "value": "0.3"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "LR",
+      "value": "0.0005"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "Layers",
+      "value": "7"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "Hidden Layers",
+      "value": "6"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "Hidden Size",
+      "value": "16"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "Temperature",
+      "value": "0.5"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "Batch Size",
+      "value": "8192"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "WarmUp",
+      "value": "(0.35,4)"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "Output Latent Expression",
+      "value": "false"
+     }
+    ],
+    "url": {
+     "kind": "Url",
+     "uri": "https://github.com/tercen/scyan_operator"
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [
+    {
+     "kind": "Pair",
+     "key": "cpu",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "ram",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "cpu-shares",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "tercen.collect.stats",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "debug",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "preferred.run.ctx",
+     "value": ""
+    }
+   ],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}
