@@ -1,0 +1,38 @@
+name: cytoshrink
+channels:
+  - conda-forge      # primary — best Apple Silicon (arm64) coverage
+  - defaults
+dependencies:
+  # ── Python ──────────────────────────────────────────────────────────────
+  - python=3.11
+
+  # ── Core scientific stack (installed via conda for arm64 binaries) ──────
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - tqdm
+  - openpyxl          # Excel I/O
+
+  # ── Single-cell / AnnData stack ─────────────────────────────────────────
+  - anndata
+  - scanpy
+
+  # ── UMAP (conda-forge handles numba/llvmlite arm64 correctly) ───────────
+  - umap-learn
+  - numba
+  - pynndescent
+
+  # ── Jupyter ─────────────────────────────────────────────────────────────
+  - jupyterlab
+  - nb_conda_kernels  # makes this env visible in JupyterLab kernel picker
+
+  # ── pip-only packages (flow cytometry specific) ─────────────────────────
+  - pip
+  - pip:
+    - fcsparser        # FCS file reader
+    - fcswrite         # FCS file writer
+    - cytonormpy       # CytoNorm batch normalisation (Python port)
+    - flowsom          # FlowSOM clustering (Python port)
