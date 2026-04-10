@@ -1,17 +1,55 @@
-# Data files
+# ── Large data outputs ─────────────────────────────────────────────────────────
+*.h5ad
+*.h5
+*.hdf5
+*.loom
+
+# FCS files (raw data lives on LaCie, not in repo)
 *.fcs
-*.csv
-*.xlsx
-Rdata/
-analysis_output/
-docs/
+*.FCS
 
-# Python
-__pycache__/
-*.pyc
+# Output folders
+output/
+outputs/
+results/
+figures/
+plots/
+exports/
+fcs_exports/
+differential_analysis/
+
+# ── Jupyter ────────────────────────────────────────────────────────────────────
 .ipynb_checkpoints/
+*/.ipynb_checkpoints/
 
-# R
-*.rds
-*.RData
-R_scripts/
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.env
+.venv
+env/
+venv/
+
+# ── Conda ──────────────────────────────────────────────────────────────────────
+.conda/
+
+# ── macOS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ── Large CSVs / intermediate data ────────────────────────────────────────────
+# Uncomment if you want to exclude CSVs too:
+# *.csv
+
+# ── R leftovers (if any) ───────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
