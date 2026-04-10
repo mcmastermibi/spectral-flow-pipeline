@@ -1,0 +1,282 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "1f5684ddf88e02db7f2933f334aceacbf56e8d5e214158aeb9fa945154197ab8",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "6ae6d150-d99d-11f0-aede-eb6357c0845a",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "1f5684ddf88e02db7f2933f334aceacbf56e8d5e214158aeb9fa945154197ab8"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 2,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "37002bc6-2eb2-4492-8b43-cf314bc8406b",
+   "name": ".ci",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "2a66da4f-8f90-4410-a1b4-68af710e395d",
+   "name": "ds8.count",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/1f/56/1f5684ddf88e02db7f2933f334aceacbf56e8d5e214158aeb9fa945154197ab8",
+ "relation": {
+  "kind": "Relation",
+  "id": "5220c246-5714-411a-8feb-865dc83382f9"
+ },
+ "size": 0,
+ "storageSize": 168.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "RenameRelation",
+   "id": "6781c8fb-3ee6-4206-9160-79d9c29a0e88",
+   "relation": {
+    "kind": "CompositeRelation",
+    "id": "ad99d68b-8a46-43da-a26a-82213ef40621",
+    "joinOperators": [
+     {
+      "kind": "JoinOperator",
+      "joinType": "leftOuter",
+      "leftPair": {
+       "kind": "ColumnPair",
+       "lColumns": [
+        ".ci"
+       ],
+       "rColumns": [
+        "cf728b7056de643e57118dfe4aa2ed3d87635f3e4776bd05631da1c4802c209b._rids"
+       ]
+      },
+      "rightRelation": {
+       "kind": "SimpleRelation",
+       "id": "cf728b7056de643e57118dfe4aa2ed3d87635f3e4776bd05631da1c4802c209b",
+       "index": 1
+      }
+     }
+    ],
+    "mainRelation": {
+     "kind": "SimpleRelation",
+     "id": "5687f519e19298fe542b5f1f63dccb87f5ebde2a303d1dac0323b335291f3c7b",
+     "index": 0
+    }
+   },
+   "inNames": [
+    ".ci",
+    "ds7.flag",
+    "5687f519e19298fe542b5f1f63dccb87f5ebde2a303d1dac0323b335291f3c7b._rids",
+    "5687f519e19298fe542b5f1f63dccb87f5ebde2a303d1dac0323b335291f3c7b.tlbId",
+    "scyan..event_id",
+    "cf728b7056de643e57118dfe4aa2ed3d87635f3e4776bd05631da1c4802c209b._rids",
+    "cf728b7056de643e57118dfe4aa2ed3d87635f3e4776bd05631da1c4802c209b.tlbId",
+    "scyan..event_id"
+   ],
+   "outNames": [
+    ".ci",
+    "ds7.flag",
+    "5687f519e19298fe542b5f1f63dccb87f5ebde2a303d1dac0323b335291f3c7b._rids",
+    "5687f519e19298fe542b5f1f63dccb87f5ebde2a303d1dac0323b335291f3c7b.tlbId",
+    "scyan..event_id",
+    "cf728b7056de643e57118dfe4aa2ed3d87635f3e4776bd05631da1c4802c209b._rids",
+    "cf728b7056de643e57118dfe4aa2ed3d87635f3e4776bd05631da1c4802c209b.tlbId",
+    "ds7..event_id"
+   ]
+  },
+  "colColumns": [
+   {
+    "kind": "Factor",
+    "name": "ds7.flag",
+    "type": "string"
+   }
+  ],
+  "rowColumns": [],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "ds7..event_id",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "",
+     "type": "string"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [],
+    "colors": [],
+    "preprocessors": []
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": []
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "ds8",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "Count",
+    "version": "1.1.1",
+    "operatorId": "36",
+    "operatorKind": "ROperator",
+    "propertyValues": [],
+    "url": {
+     "kind": "Url",
+     "uri": "https://github.com/tercen/count_operator"
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "https://tercen.com/_ontology/tercen",
+     "ontologyVersion": "0.0.1",
+     "inputSpecs": [
+      {
+       "kind": "CrosstabSpec",
+       "metaFactors": [
+        {
+         "kind": "MetaFactor",
+         "name": "Row",
+         "type": "",
+         "description": "Stratifying factor for rows (optional)",
+         "ontologyMapping": "row",
+         "crosstabMapping": "row",
+         "cardinality": "0..n",
+         "factors": []
+        },
+        {
+         "kind": "MetaFactor",
+         "name": "Column",
+         "type": "",
+         "description": "Stratifying factor for columns (optional)",
+         "ontologyMapping": "column",
+         "crosstabMapping": "column",
+         "cardinality": "0..n",
+         "factors": []
+        }
+       ],
+       "axis": [
+        {
+         "kind": "AxisSpec",
+         "metaFactors": [
+          {
+           "kind": "MetaFactor",
+           "name": "Observations",
+           "type": "numeric",
+           "description": "Observations to be counted per cell",
+           "ontologyMapping": "observation",
+           "crosstabMapping": "y",
+           "cardinality": "1..n",
+           "factors": []
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "outputSpecs": []
+    }
+   },
+   "environment": [
+    {
+     "kind": "Pair",
+     "key": "cpu",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "ram",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "cpu-shares",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "tercen.collect.stats",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "debug",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "preferred.run.ctx",
+     "value": ""
+    }
+   ],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

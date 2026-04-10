@@ -1,0 +1,302 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "b5f857ff49f109694bbb5ea516594d25b6b0d45a55280001b3c99f4fcdee6a6d",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "1df36279-6460-424e-8ba3-f6ad26f4f90c",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "b5f857ff49f109694bbb5ea516594d25b6b0d45a55280001b3c99f4fcdee6a6d"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 3230712,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "2d88bcad-eb44-4bd8-89ac-578ff30dfc65",
+   "name": "autogating_dead._Gate",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "782245df-9e7c-4754-9f5e-2d77069c63bb",
+   "name": "autogating_dead.filename",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "60a40163-a877-4e85-a8e3-24bf56ab5a92",
+   "name": "autogating_dead.event_id",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/b5/f8/b5f857ff49f109694bbb5ea516594d25b6b0d45a55280001b3c99f4fcdee6a6d",
+ "relation": {
+  "kind": "Relation",
+  "id": "c6eed143-8125-4c91-9a05-3ba3d9288d7c"
+ },
+ "size": 9615264,
+ "storageSize": 9615264.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "CompositeRelation",
+   "id": "39f60ea4-9174-498a-80f9-6dd44059ac1e",
+   "joinOperators": [
+    {
+     "kind": "JoinOperator",
+     "joinType": "leftOuter",
+     "leftPair": {
+      "kind": "ColumnPair",
+      "lColumns": [
+       "event_id"
+      ],
+      "rColumns": [
+       "event_id"
+      ]
+     },
+     "rightRelation": {
+      "kind": "SimpleRelation",
+      "id": "e54d951339de789cb686f6c7776a6940a091e1740bf3541355a8fa7a6899cc4b",
+      "index": 1
+     }
+    }
+   ],
+   "mainRelation": {
+    "kind": "SimpleRelation",
+    "id": "f404d454616346d12f7e7a47e8537150b5eddd72016a37770ed99845180567fe",
+    "index": 0
+   }
+  },
+  "colColumns": [
+   {
+    "kind": "Factor",
+    "name": "filename",
+    "type": "string"
+   }
+  ],
+  "rowColumns": [],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "ViaDye Red--A",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "",
+     "type": "string"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [
+     {
+      "kind": "Factor",
+      "name": "filename",
+      "type": "string"
+     },
+     {
+      "kind": "Factor",
+      "name": "event_id",
+      "type": "double"
+     }
+    ],
+    "colors": [],
+    "preprocessors": [
+     {
+      "kind": "PreProcessor",
+      "type": "y",
+      "operatorRef": {
+       "kind": "OperatorRef",
+       "name": "logicle",
+       "version": "1.0.0",
+       "operatorId": "5ba24424-6e73-40f3-a65d-0448fa5d4311",
+       "operatorKind": "Operator",
+       "propertyValues": [
+        {
+         "kind": "PropertyValue",
+         "name": "estimate",
+         "value": "auto"
+        },
+        {
+         "kind": "PropertyValue",
+         "name": "A",
+         "value": "0"
+        },
+        {
+         "kind": "PropertyValue",
+         "name": "bins",
+         "value": "4096"
+        },
+        {
+         "kind": "PropertyValue",
+         "name": "T",
+         "value": "262144"
+        },
+        {
+         "kind": "PropertyValue",
+         "name": "W",
+         "value": "0.5"
+        },
+        {
+         "kind": "PropertyValue",
+         "name": "M",
+         "value": "4.5"
+        },
+        {
+         "kind": "PropertyValue",
+         "name": "test-estimate",
+         "value": ""
+        }
+       ],
+       "url": {
+        "kind": "Url",
+        "uri": ""
+       },
+       "operatorSpec": {
+        "kind": "OperatorSpec",
+        "ontologyUri": "",
+        "ontologyVersion": "",
+        "inputSpecs": [],
+        "outputSpecs": []
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": []
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "autogating_dead",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "Automated Gating",
+    "version": "1.0.5",
+    "operatorId": "34",
+    "operatorKind": "DockerOperator",
+    "propertyValues": [
+     {
+      "kind": "PropertyValue",
+      "name": "gating_method",
+      "value": "1D - Tail gate"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "gate_name",
+      "value": "Gate"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "stringency",
+      "value": "0.03"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "plot.width",
+      "value": "750"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "plot.height",
+      "value": "750"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "seed",
+      "value": "-1"
+     }
+    ],
+    "url": {
+     "kind": "Url",
+     "uri": "https://github.com/tercen/automated_gating_operator"
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

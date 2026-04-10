@@ -1,0 +1,960 @@
+{
+ "kind": "TableSchema",
+ "id": "695df3282cc03bd711cfbf56e3e223af050024604bd1aa181d687094701f8c0a",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "example_batches_fcs.zip",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "695df3282cc03bd711cfbf56e3e223af050024604bd1aa181d687094701f8c0a"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 3000,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "15f5d03c-f6e8-429c-98e0-d43c56978067",
+   "name": "Time",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "68bb139f-518a-4b19-8dfc-136d618851c5",
+   "name": "Event_length",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "105954a3-671e-4ef1-85b2-5bcadec76357",
+   "name": "Y89Di",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "a4723cb3-fd8d-498e-a34b-c6fe9f4f357f",
+   "name": "BC1",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "154733ef-bc01-4dd4-809e-796fcdeb3ed3",
+   "name": "BC2",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "f1b48f43-aa86-465b-9660-fba3e881daa6",
+   "name": "BC3",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "e19454b3-e672-4157-b949-b586e1ecf544",
+   "name": "BC4",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "9c6bdb0e-66dc-4175-b95e-98c37a281c4b",
+   "name": "BC5",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "cc60c4a2-dd85-4427-ae01-bbf94afc0764",
+   "name": "BC6",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "399d59fc-afb0-4577-bc06-b8eb106f9f7e",
+   "name": "CD235ab_CD61",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "fdd2097d-76ac-4d31-bc0a-91cecb971989",
+   "name": "CD45",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "55a3b73b-ecea-4038-b246-1a880f7e9f38",
+   "name": "I127Di",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "8dc93f9d-632d-4b49-9892-c417acba15d7",
+   "name": "Ba138Di",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "a05310e3-a4b6-4b64-a599-2f0261ca066d",
+   "name": "CD66",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "f1a55e7d-9580-49ce-8a65-dc81c0ca1d00",
+   "name": "Ce140Di",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "b318b4fe-1baa-4e79-ae97-ca60bd2b836b",
+   "name": "CD7",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "53dfbef5-14a3-4fde-bd7c-aeaaf5f906fc",
+   "name": "CD19",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "c364f99e-83db-49d9-ac03-68fbb9a7ea8e",
+   "name": "CD45RA",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d304b15b-c085-4ab7-ab4b-fda66d60ed81",
+   "name": "CD11b",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "4fe7d75a-b316-4d3f-a6ca-71ad48df43f1",
+   "name": "CD4",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "7b84b92b-7dcf-4cf6-8582-966c531b21c4",
+   "name": "CD8a",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "a341405a-99b3-4011-80d1-fb6549ae496b",
+   "name": "CD11c",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "5b12c445-5e10-4c3d-a557-8b02d23838d9",
+   "name": "CD123",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "48723990-0eaa-481b-8e29-16802ab8065c",
+   "name": "CREB",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "5f6701bd-e68e-44b4-a1c6-bb3d77df690b",
+   "name": "STAT5",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "2dd6225c-b04b-4b7a-88fc-68dc93614e48",
+   "name": "p38",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "e85ab395-b3ee-4ecf-a105-335d77c90f45",
+   "name": "TCRgd",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "7475bd40-abe7-4b03-b270-69e3d7bd39ee",
+   "name": "STAT1",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "e661cb63-d0c9-4134-ba31-d6d906c20860",
+   "name": "STAT3",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d80154c9-4f6c-4abc-93ab-0656f0e91904",
+   "name": "S6",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "cbdf8e04-96e8-477e-a5a4-daa30522c66d",
+   "name": "CXCR3",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d895486d-8f42-4819-8d07-f4d6727f7ac0",
+   "name": "CD161",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "fd070021-db50-428d-83f1-c024d9cd70ef",
+   "name": "CD33",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "5756311e-3fca-4b17-a6ae-e773e9c2dba0",
+   "name": "MAPKAPK2",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "da95f410-b729-4225-a49c-6e6e7edebd46",
+   "name": "Tbet",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d5e6ee33-5cb2-4814-ba42-8fdd77bab07c",
+   "name": "Dy161Di",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "16d1d032-6b35-4d77-93d1-0b33746333bf",
+   "name": "FoxP3",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "1596b0a7-850a-44a5-b4a1-6aeee8dfcae8",
+   "name": "Dy163Di",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "69f2e59c-87a4-4062-95b0-3aade8cad4e0",
+   "name": "IkB",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "0155bf24-e32d-40d8-8a99-0d4f92c6cd15",
+   "name": "CD16",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "68ca9b54-b2fb-449f-8bc8-78a84af8821d",
+   "name": "NFkB",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "03cdab41-9980-4dec-b4db-6f9dfa38c5db",
+   "name": "ERK",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "242c516c-bc45-46a5-9e07-12c72c6dc92c",
+   "name": "CCR9",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "9e004632-8ab4-4f97-a12c-ef2c6d26ef5c",
+   "name": "CD25",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "fb3049a7-b1bd-4c6c-85ca-342df85feb4c",
+   "name": "CD3",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "72408a26-2770-4d16-9095-e07413e8478a",
+   "name": "CCR7",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "e019f9a9-3cb3-4d25-83e1-6ae870f1aa5a",
+   "name": "CD15",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "62a5eb3b-8d75-443e-912f-1e8af40ee5c1",
+   "name": "CCR2",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "ee112646-e5be-4ced-a31a-d7c8404bbde5",
+   "name": "HLADR",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d283e433-896b-4226-ad28-43fb2be0766d",
+   "name": "CD14",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "353d83c1-e57e-433a-9965-1d89f4acf84b",
+   "name": "CD56",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "f43df977-d04d-4b0d-9f32-164a879499ae",
+   "name": "DNA1",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "4c929ac8-879b-4c1a-9788-78bc906bd952",
+   "name": "DNA2",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "2a5870b5-e981-4962-8c58-ce877ab72ac4",
+   "name": "Pt195Di",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "8a4c62d9-2431-4405-af92-7db072b13ff8",
+   "name": "beadDist",
+   "type": "double",
+   "nRows": 3000,
+   "size": 24000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "bad6c093-eb8c-4bfe-a4de-d474ca046429",
+   "name": ".ci",
+   "type": "int32",
+   "nRows": 3000,
+   "size": 12000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "59e2d0df-f1eb-48b8-b37a-708beda906cf",
+   "name": "filename",
+   "type": "string",
+   "nRows": 3000,
+   "size": 105000,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/69/5d/695df3282cc03bd711cfbf56e3e223af050024604bd1aa181d687094701f8c0a",
+ "relation": {
+  "kind": "Relation",
+  "id": "d42a7241-109e-4b82-a062-84526477f8ca"
+ },
+ "size": 1317256,
+ "storageSize": 1317256.0
+}

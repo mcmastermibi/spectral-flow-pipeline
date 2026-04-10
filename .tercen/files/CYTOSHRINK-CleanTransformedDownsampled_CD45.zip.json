@@ -1,0 +1,43 @@
+{
+ "kind": "FileDocument",
+ "id": "CYTOSHRINK-CleanTransformedDownsampled_CD45.zip",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "CYTOSHRINK-CleanTransformedDownsampled_CD45.zip",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "dataUri": "lfs/2b/fa/84a1a1318138dbe7f71009ba09305e8551720199f5741d38864e827f1afb",
+ "metadata": {
+  "kind": "FileMetadata",
+  "contentType": "",
+  "cacheControl": "",
+  "contentEncoding": "",
+  "contentLanguage": "",
+  "md5Hash": ""
+ },
+ "size": 109332744,
+ "storageSize": 109332744.0
+}

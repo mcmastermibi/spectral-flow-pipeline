@@ -1,0 +1,96 @@
+{
+ "kind": "TableSchema",
+ "id": "f4ee2092d9285fd4e314650c0158c29e5b5110bff7bd38fb32975d0840005732",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "Channel-Descriptions-CYTOSHRINK-batchCorrected_CD45.zip-10_20_25-15_14_56",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "f4ee2092d9285fd4e314650c0158c29e5b5110bff7bd38fb32975d0840005732"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "39",
+ "nRows": 34,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "717ce6a1-608a-4bdc-997c-d70a70060c6b",
+   "name": "channel_name",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "32de9e50-a23d-44f1-8290-5f0730e674d7",
+   "name": "channel_description",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "4a114d93-f57b-4119-9119-337adbabff66",
+   "name": "channel_id",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/f4/ee/f4ee2092d9285fd4e314650c0158c29e5b5110bff7bd38fb32975d0840005732",
+ "relation": {
+  "kind": "Relation",
+  "id": "f7b93092-6f3a-481c-959c-433f692537d9"
+ },
+ "size": 2216,
+ "storageSize": 2216.0
+}

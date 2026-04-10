@@ -1,0 +1,43 @@
+{
+ "kind": "FileDocument",
+ "id": "CYTOSHRINK-batchCorrected_CD45.zip",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "CYTOSHRINK-batchCorrected_CD45.zip",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "dataUri": "lfs/c7/5c/357e576e1fd93ff2e93da1209ac1ed90354b27cf90609e3b29c554ebbede",
+ "metadata": {
+  "kind": "FileMetadata",
+  "contentType": "",
+  "cacheControl": "",
+  "contentEncoding": "",
+  "contentLanguage": "",
+  "md5Hash": ""
+ },
+ "size": 108976996,
+ "storageSize": 108976996.0
+}

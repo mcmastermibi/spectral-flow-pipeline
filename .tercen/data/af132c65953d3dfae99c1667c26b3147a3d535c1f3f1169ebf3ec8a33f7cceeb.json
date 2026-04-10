@@ -1,0 +1,1075 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "af132c65953d3dfae99c1667c26b3147a3d535c1f3f1169ebf3ec8a33f7cceeb",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "7b576d50-d8db-11f0-aede-eb6357c0845a",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "af132c65953d3dfae99c1667c26b3147a3d535c1f3f1169ebf3ec8a33f7cceeb"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 338,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "1be0ab29-4547-4de6-bc4a-ed486a06e1aa",
+   "name": "ds5.group_1",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d4334ccb-a0d3-4e38-b6da-3f952055162d",
+   "name": "ds5.group_2",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "acf62603-a881-43f2-890c-e865b553c2d8",
+   "name": ".ri",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "6557e51f-2a36-4af3-86c6-81901d427df9",
+   "name": "ds5.logFC",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "c4ca16ef-d3ee-4993-9880-98a2b0ef9e01",
+   "name": "ds5.AveExpr",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "c661ed30-2912-4e41-aa13-4cd353b5f9f7",
+   "name": "ds5.t",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d672733b-a351-482c-b910-d5253b5fec00",
+   "name": "ds5.p_val",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "b4d7da1f-6615-4dc3-963b-ac20a4987d90",
+   "name": "ds5.p_adj",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "5bb3adb6-dc9a-4247-b512-bef4016b1f7e",
+   "name": "ds5.B",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "dbce4c39-152e-438c-892a-0fc26f2d7b8a",
+   "name": ".ci",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/af/13/af132c65953d3dfae99c1667c26b3147a3d535c1f3f1169ebf3ec8a33f7cceeb",
+ "relation": {
+  "kind": "Relation",
+  "id": "d95b5cf7-e37a-4d5c-8bc4-4390bd8e5e20"
+ },
+ "size": 0,
+ "storageSize": 20608.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "CompositeRelation",
+   "id": "f13f854a-c2f5-47eb-b6a1-08b9bd3512ac",
+   "joinOperators": [
+    {
+     "kind": "JoinOperator",
+     "joinType": "leftOuter",
+     "leftPair": {
+      "kind": "ColumnPair",
+      "lColumns": [
+       "scyan.Predicted_Population",
+       "ds4..antigen"
+      ],
+      "rColumns": [
+       "scyan.Predicted_Population",
+       "ds4..antigen"
+      ]
+     },
+     "rightRelation": {
+      "kind": "RenameRelation",
+      "id": "bd06891c-d045-4a97-99ec-899e7da2adbd",
+      "relation": {
+       "kind": "CompositeRelation",
+       "id": "3c11866b-2b80-4072-ba62-48cba096cd5c",
+       "joinOperators": [
+        {
+         "kind": "JoinOperator",
+         "joinType": "leftOuter",
+         "leftPair": {
+          "kind": "ColumnPair",
+          "lColumns": [
+           ".ri"
+          ],
+          "rColumns": [
+           "30542231785ab03428c1aaf64d28758beae0c874467c6b86f8536114c7dbc7ae._rids"
+          ]
+         },
+         "rightRelation": {
+          "kind": "SimpleRelation",
+          "id": "30542231785ab03428c1aaf64d28758beae0c874467c6b86f8536114c7dbc7ae",
+          "index": 16
+         }
+        }
+       ],
+       "mainRelation": {
+        "kind": "CompositeRelation",
+        "id": "d20bf0b6-15a1-4952-bdf4-07a1bc246086",
+        "joinOperators": [
+         {
+          "kind": "JoinOperator",
+          "joinType": "leftOuter",
+          "leftPair": {
+           "kind": "ColumnPair",
+           "lColumns": [
+            ".ci"
+           ],
+           "rColumns": [
+            "50fd9bd0a552e38aaa7f89eb6b341575b9975bac0ae3ce20cad65c6c17c4401e._rids"
+           ]
+          },
+          "rightRelation": {
+           "kind": "SimpleRelation",
+           "id": "50fd9bd0a552e38aaa7f89eb6b341575b9975bac0ae3ce20cad65c6c17c4401e",
+           "index": 15
+          }
+         }
+        ],
+        "mainRelation": {
+         "kind": "SimpleRelation",
+         "id": "ade3ae3e30521ad515639a6da345557500fc8c70823ec72855dd12ce748fb2a1",
+         "index": 14
+        }
+       }
+      },
+      "inNames": [
+       ".ri",
+       ".ci",
+       "enrich.score",
+       "enrich.p_value",
+       "enrich.neglog_p_value",
+       "ade3ae3e30521ad515639a6da345557500fc8c70823ec72855dd12ce748fb2a1._rids",
+       "ade3ae3e30521ad515639a6da345557500fc8c70823ec72855dd12ce748fb2a1.tlbId",
+       "scyan.Predicted_Population",
+       "50fd9bd0a552e38aaa7f89eb6b341575b9975bac0ae3ce20cad65c6c17c4401e._rids",
+       "50fd9bd0a552e38aaa7f89eb6b341575b9975bac0ae3ce20cad65c6c17c4401e.tlbId",
+       "ds4..antigen",
+       "30542231785ab03428c1aaf64d28758beae0c874467c6b86f8536114c7dbc7ae._rids",
+       "30542231785ab03428c1aaf64d28758beae0c874467c6b86f8536114c7dbc7ae.tlbId",
+       "scyan.Predicted_Population",
+       "ds4..antigen"
+      ],
+      "outNames": [
+       ".ri",
+       ".ci",
+       "enrich.score",
+       "enrich.p_value",
+       "enrich.neglog_p_value",
+       "ade3ae3e30521ad515639a6da345557500fc8c70823ec72855dd12ce748fb2a1._rids",
+       "ade3ae3e30521ad515639a6da345557500fc8c70823ec72855dd12ce748fb2a1.tlbId",
+       "scyan.Predicted_Population",
+       "50fd9bd0a552e38aaa7f89eb6b341575b9975bac0ae3ce20cad65c6c17c4401e._rids",
+       "50fd9bd0a552e38aaa7f89eb6b341575b9975bac0ae3ce20cad65c6c17c4401e.tlbId",
+       "ds4..antigen",
+       "30542231785ab03428c1aaf64d28758beae0c874467c6b86f8536114c7dbc7ae._rids",
+       "30542231785ab03428c1aaf64d28758beae0c874467c6b86f8536114c7dbc7ae.tlbId",
+       "enrich..Predicted_Population",
+       "enrich..antigen"
+      ]
+     }
+    }
+   ],
+   "mainRelation": {
+    "kind": "CompositeRelation",
+    "id": "dbe808ff-e843-46ab-a0df-c11ca5547342",
+    "joinOperators": [
+     {
+      "kind": "JoinOperator",
+      "joinType": "leftOuter",
+      "leftPair": {
+       "kind": "ColumnPair",
+       "lColumns": [
+        "scale..event_id"
+       ],
+       "rColumns": [
+        "scale..event_id"
+       ]
+      },
+      "rightRelation": {
+       "kind": "RenameRelation",
+       "id": "b003deab-a7eb-4427-ac35-b035b320a331",
+       "relation": {
+        "kind": "CompositeRelation",
+        "id": "9ef07e27-e5f6-4cc0-8664-9d9f227c4415",
+        "joinOperators": [
+         {
+          "kind": "JoinOperator",
+          "joinType": "leftOuter",
+          "leftPair": {
+           "kind": "ColumnPair",
+           "lColumns": [
+            ".id1"
+           ],
+           "rColumns": [
+            ".id2"
+           ]
+          },
+          "rightRelation": {
+           "kind": "SimpleRelation",
+           "id": "561346e7e6a7bbc61cfa5c11741a508d6b02a484a68aef3130cd76af621dc9f0",
+           "index": 13
+          }
+         }
+        ],
+        "mainRelation": {
+         "kind": "CompositeRelation",
+         "id": "ce5af012-c036-46d7-a0d8-34db0d1055eb",
+         "joinOperators": [
+          {
+           "kind": "JoinOperator",
+           "joinType": "leftOuter",
+           "leftPair": {
+            "kind": "ColumnPair",
+            "lColumns": [
+             ".ci"
+            ],
+            "rColumns": [
+             "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c-1._rids"
+            ]
+           },
+           "rightRelation": {
+            "kind": "SimpleRelation",
+            "id": "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c-1",
+            "index": 12
+           }
+          }
+         ],
+         "mainRelation": {
+          "kind": "SimpleRelation",
+          "id": "b346da95ab6f857e33b4477b1bcf033805df2907944a36e951e270e966faef2e",
+          "index": 11
+         }
+        }
+       },
+       "inNames": [
+        "scyan.Log_Prob",
+        ".ci",
+        ".id1",
+        "b346da95ab6f857e33b4477b1bcf033805df2907944a36e951e270e966faef2e._rids",
+        "b346da95ab6f857e33b4477b1bcf033805df2907944a36e951e270e966faef2e.tlbId",
+        "scale..event_id",
+        "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c-1._rids",
+        "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c-1.tlbId",
+        "scyan.Predicted_Population",
+        ".id2",
+        "561346e7e6a7bbc61cfa5c11741a508d6b02a484a68aef3130cd76af621dc9f0._rids",
+        "561346e7e6a7bbc61cfa5c11741a508d6b02a484a68aef3130cd76af621dc9f0.tlbId",
+        "scale..event_id"
+       ],
+       "outNames": [
+        "scyan.Log_Prob",
+        ".ci",
+        ".id1",
+        "b346da95ab6f857e33b4477b1bcf033805df2907944a36e951e270e966faef2e._rids",
+        "b346da95ab6f857e33b4477b1bcf033805df2907944a36e951e270e966faef2e.tlbId",
+        "scale..event_id",
+        "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c-1._rids",
+        "f1024a07c11019f14eecce167dbcc4b32d8b6fad0c35a5827ed8b41bc206dc2c-1.tlbId",
+        "scyan.Predicted_Population",
+        ".id2",
+        "561346e7e6a7bbc61cfa5c11741a508d6b02a484a68aef3130cd76af621dc9f0._rids",
+        "561346e7e6a7bbc61cfa5c11741a508d6b02a484a68aef3130cd76af621dc9f0.tlbId",
+        "scyan..event_id"
+       ]
+      }
+     }
+    ],
+    "mainRelation": {
+     "kind": "CompositeRelation",
+     "id": "73acc65f-0c1d-478f-8135-35f7cbb4adde",
+     "joinOperators": [
+      {
+       "kind": "JoinOperator",
+       "joinType": "leftOuter",
+       "leftPair": {
+        "kind": "ColumnPair",
+        "lColumns": [
+         "ds4..filename",
+         "ds4..event_id",
+         "ds4..antigen",
+         "ds4..fcs_colname"
+        ],
+        "rColumns": [
+         "ds4..filename",
+         "ds4..event_id",
+         "ds4..antigen",
+         "ds4..fcs_colname"
+        ]
+       },
+       "rightRelation": {
+        "kind": "RenameRelation",
+        "id": "744b09ff-fb52-4eaf-95b3-e3b583df2911",
+        "relation": {
+         "kind": "CompositeRelation",
+         "id": "0fcb2b86-7ac6-401d-905d-f8b43f99470d",
+         "joinOperators": [
+          {
+           "kind": "JoinOperator",
+           "joinType": "leftOuter",
+           "leftPair": {
+            "kind": "ColumnPair",
+            "lColumns": [
+             ".ri"
+            ],
+            "rColumns": [
+             "f3c228fc24fb110cc23eeb08cee26292ce177da9cc6e7674af6308181c5a9bf9-1._rids"
+            ]
+           },
+           "rightRelation": {
+            "kind": "SimpleRelation",
+            "id": "f3c228fc24fb110cc23eeb08cee26292ce177da9cc6e7674af6308181c5a9bf9-1",
+            "index": 10
+           }
+          }
+         ],
+         "mainRelation": {
+          "kind": "CompositeRelation",
+          "id": "fc056d5d-78e9-4e74-8da3-c0693268e7df",
+          "joinOperators": [
+           {
+            "kind": "JoinOperator",
+            "joinType": "leftOuter",
+            "leftPair": {
+             "kind": "ColumnPair",
+             "lColumns": [
+              ".ci"
+             ],
+             "rColumns": [
+              "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b-1._rids"
+             ]
+            },
+            "rightRelation": {
+             "kind": "SimpleRelation",
+             "id": "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b-1",
+             "index": 9
+            }
+           }
+          ],
+          "mainRelation": {
+           "kind": "SimpleRelation",
+           "id": "401d9d6605a9a6c214ec10a5a4b127eb89ad5a304f5c8fddce310a298666a52e-1",
+           "index": 8
+          }
+         }
+        },
+        "inNames": [
+         "scale.scaled_value",
+         ".ri",
+         ".ci",
+         "401d9d6605a9a6c214ec10a5a4b127eb89ad5a304f5c8fddce310a298666a52e-1._rids",
+         "401d9d6605a9a6c214ec10a5a4b127eb89ad5a304f5c8fddce310a298666a52e-1.tlbId",
+         "ds4..filename",
+         "ds4..event_id",
+         "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b-1._rids",
+         "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b-1.tlbId",
+         "ds4..antigen",
+         "ds4..fcs_colname",
+         "f3c228fc24fb110cc23eeb08cee26292ce177da9cc6e7674af6308181c5a9bf9-1._rids",
+         "f3c228fc24fb110cc23eeb08cee26292ce177da9cc6e7674af6308181c5a9bf9-1.tlbId",
+         "ds4..filename",
+         "ds4..event_id",
+         "ds4..antigen",
+         "ds4..fcs_colname"
+        ],
+        "outNames": [
+         "scale.scaled_value",
+         ".ri",
+         ".ci",
+         "401d9d6605a9a6c214ec10a5a4b127eb89ad5a304f5c8fddce310a298666a52e-1._rids",
+         "401d9d6605a9a6c214ec10a5a4b127eb89ad5a304f5c8fddce310a298666a52e-1.tlbId",
+         "ds4..filename",
+         "ds4..event_id",
+         "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b-1._rids",
+         "4d5b0e96fbefd54723aeea7d2a5cefadcbb1d2e212449d5c9e6580f5b4997b1b-1.tlbId",
+         "ds4..antigen",
+         "ds4..fcs_colname",
+         "f3c228fc24fb110cc23eeb08cee26292ce177da9cc6e7674af6308181c5a9bf9-1._rids",
+         "f3c228fc24fb110cc23eeb08cee26292ce177da9cc6e7674af6308181c5a9bf9-1.tlbId",
+         "scale..filename",
+         "scale..event_id",
+         "scale..antigen",
+         "scale..fcs_colname"
+        ]
+       }
+      }
+     ],
+     "mainRelation": {
+      "kind": "CompositeRelation",
+      "id": "633b405e-eece-4996-8baf-13263ed6551b",
+      "joinOperators": [
+       {
+        "kind": "JoinOperator",
+        "joinType": "leftOuter",
+        "leftPair": {
+         "kind": "ColumnPair",
+         "lColumns": [
+          "filename",
+          "downsample..event_id",
+          "annot.fcs_colname",
+          "annot.antigen"
+         ],
+         "rColumns": [
+          "filename",
+          "downsample..event_id",
+          "annot.fcs_colname",
+          "annot.antigen"
+         ]
+        },
+        "rightRelation": {
+         "kind": "RenameRelation",
+         "id": "11d29f55-98aa-4235-8364-ef8d36ae8851",
+         "relation": {
+          "kind": "CompositeRelation",
+          "id": "7777cd99-feea-47f7-bfc6-61d59036b758",
+          "joinOperators": [
+           {
+            "kind": "JoinOperator",
+            "joinType": "leftOuter",
+            "leftPair": {
+             "kind": "ColumnPair",
+             "lColumns": [
+              ".ri"
+             ],
+             "rColumns": [
+              "6a60754e7e83d4625908e491a0e0cb24a6e608be9594040f2117d16b0ff3b6fe-1._rids"
+             ]
+            },
+            "rightRelation": {
+             "kind": "SimpleRelation",
+             "id": "6a60754e7e83d4625908e491a0e0cb24a6e608be9594040f2117d16b0ff3b6fe-1",
+             "index": 7
+            }
+           }
+          ],
+          "mainRelation": {
+           "kind": "CompositeRelation",
+           "id": "c5b0b0d4-e994-4fae-bf3a-c95d2786b51a",
+           "joinOperators": [
+            {
+             "kind": "JoinOperator",
+             "joinType": "leftOuter",
+             "leftPair": {
+              "kind": "ColumnPair",
+              "lColumns": [
+               ".ci"
+              ],
+              "rColumns": [
+               "f96b1d10b30fa832a089d0e4ec4630717f6f1c33f0f0f2b3d168ac0b18331741-1._rids"
+              ]
+             },
+             "rightRelation": {
+              "kind": "SimpleRelation",
+              "id": "f96b1d10b30fa832a089d0e4ec4630717f6f1c33f0f0f2b3d168ac0b18331741-1",
+              "index": 6
+             }
+            }
+           ],
+           "mainRelation": {
+            "kind": "SimpleRelation",
+            "id": "be5ea02cb5066d26fb21113f0ff77f2c53de8cfdfa4a6641a3f63317b03e44b3-1",
+            "index": 5
+           }
+          }
+         },
+         "inNames": [
+          "ds4.identity",
+          ".ci",
+          ".ri",
+          "be5ea02cb5066d26fb21113f0ff77f2c53de8cfdfa4a6641a3f63317b03e44b3-1._rids",
+          "be5ea02cb5066d26fb21113f0ff77f2c53de8cfdfa4a6641a3f63317b03e44b3-1.tlbId",
+          "filename",
+          "downsample..event_id",
+          "f96b1d10b30fa832a089d0e4ec4630717f6f1c33f0f0f2b3d168ac0b18331741-1._rids",
+          "f96b1d10b30fa832a089d0e4ec4630717f6f1c33f0f0f2b3d168ac0b18331741-1.tlbId",
+          "annot.fcs_colname",
+          "annot.antigen",
+          "6a60754e7e83d4625908e491a0e0cb24a6e608be9594040f2117d16b0ff3b6fe-1._rids",
+          "6a60754e7e83d4625908e491a0e0cb24a6e608be9594040f2117d16b0ff3b6fe-1.tlbId",
+          "filename",
+          "downsample..event_id",
+          "annot.fcs_colname",
+          "annot.antigen"
+         ],
+         "outNames": [
+          "ds4.identity",
+          ".ci",
+          ".ri",
+          "be5ea02cb5066d26fb21113f0ff77f2c53de8cfdfa4a6641a3f63317b03e44b3-1._rids",
+          "be5ea02cb5066d26fb21113f0ff77f2c53de8cfdfa4a6641a3f63317b03e44b3-1.tlbId",
+          "filename",
+          "downsample..event_id",
+          "f96b1d10b30fa832a089d0e4ec4630717f6f1c33f0f0f2b3d168ac0b18331741-1._rids",
+          "f96b1d10b30fa832a089d0e4ec4630717f6f1c33f0f0f2b3d168ac0b18331741-1.tlbId",
+          "annot.fcs_colname",
+          "annot.antigen",
+          "6a60754e7e83d4625908e491a0e0cb24a6e608be9594040f2117d16b0ff3b6fe-1._rids",
+          "6a60754e7e83d4625908e491a0e0cb24a6e608be9594040f2117d16b0ff3b6fe-1.tlbId",
+          "ds4..filename",
+          "ds4..event_id",
+          "ds4..fcs_colname",
+          "ds4..antigen"
+         ]
+        }
+       }
+      ],
+      "mainRelation": {
+       "kind": "CompositeRelation",
+       "id": "52528f1a-7ffb-4811-95a7-54f054b60065",
+       "joinOperators": [
+        {
+         "kind": "JoinOperator",
+         "joinType": "leftOuter",
+         "leftPair": {
+          "kind": "ColumnPair",
+          "lColumns": [
+           "event_id"
+          ],
+          "rColumns": [
+           "event_id"
+          ]
+         },
+         "rightRelation": {
+          "kind": "RenameRelation",
+          "id": "0591847f-c6dc-4238-939b-934a17848d3e",
+          "relation": {
+           "kind": "SimpleRelation",
+           "id": "ebfae982a90085f924caa0936faac3b97265c26d3e6d19e72c0b6ef331880efa-1",
+           "index": 4
+          },
+          "inNames": [
+           "event_id",
+           "ebfae982a90085f924caa0936faac3b97265c26d3e6d19e72c0b6ef331880efa-1._rids",
+           "ebfae982a90085f924caa0936faac3b97265c26d3e6d19e72c0b6ef331880efa-1.tlbId",
+           "event_id"
+          ],
+          "outNames": [
+           "event_id",
+           "ebfae982a90085f924caa0936faac3b97265c26d3e6d19e72c0b6ef331880efa-1._rids",
+           "ebfae982a90085f924caa0936faac3b97265c26d3e6d19e72c0b6ef331880efa-1.tlbId",
+           "downsample..event_id"
+          ]
+         }
+        }
+       ],
+       "mainRelation": {
+        "kind": "CompositeRelation",
+        "id": "c2badeac-ad31-40f0-ab72-f8a282675a0d",
+        "joinOperators": [
+         {
+          "kind": "JoinOperator",
+          "joinType": "r.o.f",
+          "leftPair": {
+           "kind": "ColumnPair",
+           "lColumns": [
+            "filename"
+           ],
+           "rColumns": [
+            "sample.filename"
+           ]
+          },
+          "rightRelation": {
+           "kind": "RenameRelation",
+           "id": "d1fe0730-5850-4c67-93c5-02d01ca490b7",
+           "relation": {
+            "kind": "RenameRelation",
+            "id": "f56cb978-9adf-4503-aac7-fb8a3f4e1a1c",
+            "relation": {
+             "kind": "SimpleRelation",
+             "id": "7af25e10b0c46af40af9156c23df13078f4610fd2635b087d134a5e8beec15c3",
+             "index": 3
+            },
+            "inNames": [
+             "filename",
+             "type",
+             "patient_id",
+             "Condition",
+             "7af25e10b0c46af40af9156c23df13078f4610fd2635b087d134a5e8beec15c3._rids"
+            ],
+            "outNames": [
+             "filename",
+             "type",
+             "patient_id",
+             "Condition",
+             "rowId"
+            ]
+           },
+           "inNames": [
+            "filename",
+            "type",
+            "patient_id",
+            "Condition",
+            "rowId"
+           ],
+           "outNames": [
+            "sample.filename",
+            "sample.type",
+            "sample.patient_id",
+            "sample.Condition",
+            "sample.rowId"
+           ]
+          }
+         }
+        ],
+        "mainRelation": {
+         "kind": "CompositeRelation",
+         "id": "debdcc2b-a2ea-4335-9fca-68ddfb6db7a2",
+         "joinOperators": [
+          {
+           "kind": "JoinOperator",
+           "joinType": "r.o.f",
+           "leftPair": {
+            "kind": "ColumnPair",
+            "lColumns": [
+             "channel.variable"
+            ],
+            "rColumns": [
+             "annot.fcs_colname"
+            ]
+           },
+           "rightRelation": {
+            "kind": "RenameRelation",
+            "id": "ee7cbf6c-2391-488b-88e0-de7d26de3e7a",
+            "relation": {
+             "kind": "RenameRelation",
+             "id": "97daddfb-3dd6-4575-a475-61b4f5f1a197",
+             "relation": {
+              "kind": "SimpleRelation",
+              "id": "f0a7a1551a46f7244898fc46699707822308913969e4972dc78751a08d3e25e7",
+              "index": 2
+             },
+             "inNames": [
+              "fcs_colname",
+              "antigen",
+              "marker_class",
+              "combined",
+              "f0a7a1551a46f7244898fc46699707822308913969e4972dc78751a08d3e25e7._rids"
+             ],
+             "outNames": [
+              "fcs_colname",
+              "antigen",
+              "marker_class",
+              "combined",
+              "rowId"
+             ]
+            },
+            "inNames": [
+             "fcs_colname",
+             "antigen",
+             "marker_class",
+             "combined",
+             "rowId"
+            ],
+            "outNames": [
+             "annot.fcs_colname",
+             "annot.antigen",
+             "annot.marker_class",
+             "annot.combined",
+             "annot.rowId"
+            ]
+           }
+          }
+         ],
+         "mainRelation": {
+          "kind": "GatherRelation",
+          "id": "861ca155-5fb4-4aeb-b87a-43b3b075338c",
+          "relation": {
+           "kind": "CompositeRelation",
+           "id": "72ff82cb-2563-4de5-a78d-9ed486bf37b7",
+           "joinOperators": [
+            {
+             "kind": "JoinOperator",
+             "joinType": "leftOuter",
+             "leftPair": {
+              "kind": "ColumnPair",
+              "lColumns": [
+               "event_id"
+              ],
+              "rColumns": [
+               "event_id"
+              ]
+             },
+             "rightRelation": {
+              "kind": "SimpleRelation",
+              "id": "71fb5c5fd0e79dc22a126f0a62730f197ee6a57cf6f8a929e781c9ccdc3cf356-1",
+              "index": 1
+             }
+            }
+           ],
+           "mainRelation": {
+            "kind": "SimpleRelation",
+            "id": "b4dc454b7723e41c19de0d1ae7020233e149c43527a92c966f38e1a4ed917d6f-1",
+            "index": 0
+           }
+          },
+          "names": [
+           "BUV395-A",
+           "BUV563-A",
+           "BUV615-A",
+           "BUV661-A",
+           "BUV805-A",
+           "BV421-A",
+           "Pacific Blue-A",
+           "BV510-A",
+           "cFluor V547-A",
+           "BV570-A",
+           "BV605-A",
+           "BV650-A",
+           "BV711-A",
+           "BV750-A",
+           "BV785-A",
+           "BB515-A",
+           "cFluor B532-A",
+           "BD H Real Blue 780-A",
+           "PE-A",
+           "PE-Dazzle594-A",
+           "PE-Fire 640-A",
+           "PE-Cy5-A",
+           "PE-Fire 700-A",
+           "cFluor BYG750-A",
+           "PE-Cy7-A",
+           "PE-Fire810-A",
+           "APC-A",
+           "Alexa Fluor 647-A",
+           "Spark NIR 685-A",
+           "R718-A",
+           "ViaDye Red--A",
+           "APC-Fire 750-A",
+           "cFluor R840-A",
+           "AF-A"
+          ],
+          "valueName": "channel.value",
+          "variableName": "channel.variable",
+          "valueType": "double",
+          "gatherType": ""
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "colColumns": [
+   {
+    "kind": "Factor",
+    "name": "enrich..Predicted_Population",
+    "type": "string"
+   }
+  ],
+  "rowColumns": [
+   {
+    "kind": "Factor",
+    "name": "enrich..antigen",
+    "type": "string"
+   }
+  ],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "ds4.identity",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "ds4..filename",
+     "type": "string"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [],
+    "colors": [
+     {
+      "kind": "Factor",
+      "name": "sample.Condition",
+      "type": "string"
+     }
+    ],
+    "preprocessors": []
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": [
+    {
+     "kind": "NamedFilter",
+     "logical": "and",
+     "not": false,
+     "filterExprs": [
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "state",
+       "factor": {
+        "kind": "Factor",
+        "name": "annot.marker_class",
+        "type": "string"
+       },
+       "preProcessors": []
+      }
+     ],
+     "meta": [],
+     "name": "annot.marker_class"
+    },
+    {
+     "kind": "NamedFilter",
+     "logical": "or",
+     "not": false,
+     "filterExprs": [
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "BL",
+       "factor": {
+        "kind": "Factor",
+        "name": "sample.Condition",
+        "type": "string"
+       },
+       "preProcessors": []
+      },
+      {
+       "kind": "FilterExpr",
+       "filterOp": "equals",
+       "stringValue": "C2",
+       "factor": {
+        "kind": "Factor",
+        "name": "sample.Condition",
+        "type": "string"
+       },
+       "preProcessors": []
+      }
+     ],
+     "meta": [],
+     "name": "sample.Condition"
+    }
+   ]
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "ds5",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "diffcyt",
+    "version": "0.4.4",
+    "operatorId": "61",
+    "operatorKind": "DockerOperator",
+    "propertyValues": [
+     {
+      "kind": "PropertyValue",
+      "name": "method",
+      "value": "DS_limma"
+     },
+     {
+      "kind": "PropertyValue",
+      "name": "reference.index",
+      "value": "1"
+     }
+    ],
+    "url": {
+     "kind": "Url",
+     "uri": "https://github.com/tercen/diffcyt_operator"
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [
+    {
+     "kind": "Pair",
+     "key": "cpu",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "ram",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "cpu-shares",
+     "value": "0"
+    },
+    {
+     "kind": "Pair",
+     "key": "tercen.collect.stats",
+     "value": "false"
+    },
+    {
+     "kind": "Pair",
+     "key": "debug",
+     "value": "false"
+    }
+   ],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

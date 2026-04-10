@@ -1,0 +1,43 @@
+{
+ "kind": "FileDocument",
+ "id": "Jamie_normalized/Normalized.zip",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "Normalized.zip",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "59",
+ "dataUri": "lfs/f1/8e/3fa74a857da7cf0d108ae1555d052d5916debc7a214ac504740f95035c17",
+ "metadata": {
+  "kind": "FileMetadata",
+  "contentType": "",
+  "cacheControl": "",
+  "contentEncoding": "",
+  "contentLanguage": "",
+  "md5Hash": ""
+ },
+ "size": 634546243,
+ "storageSize": 634546243.0
+}

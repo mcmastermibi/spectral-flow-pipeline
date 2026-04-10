@@ -1,0 +1,43 @@
+{
+ "kind": "FileDocument",
+ "id": "result",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "result",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": true,
+ "projectId": "",
+ "folderId": "",
+ "dataUri": "lfs/ac/c3/f18ec77976eb015b85513905e472caaae8edc0be51c27bc5128a94376ff6",
+ "metadata": {
+  "kind": "FileMetadata",
+  "contentType": "application/octet-stream",
+  "cacheControl": "",
+  "contentEncoding": "",
+  "contentLanguage": "",
+  "md5Hash": ""
+ },
+ "size": 0,
+ "storageSize": 10187.0
+}

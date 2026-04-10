@@ -1,0 +1,43 @@
+{
+ "kind": "FileDocument",
+ "id": "CS-1019-005.zip",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "CS-1019-005.zip",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "dataUri": "lfs/57/2e/3e5db5611528af4ba372ca9b0908e10ed9a564dc725910b16262f464eaca",
+ "metadata": {
+  "kind": "FileMetadata",
+  "contentType": "",
+  "cacheControl": "",
+  "contentEncoding": "",
+  "contentLanguage": "",
+  "md5Hash": ""
+ },
+ "size": 509932275,
+ "storageSize": 509932275.0
+}

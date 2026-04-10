@@ -1,0 +1,158 @@
+{
+ "kind": "CubeQueryTableSchema",
+ "id": "7a859f1689880db0814a8b897d140a5c748b7aa4ed1536444886637cdbea779e",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "row",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "js0.antigen.size_in_bytes",
+   "value": "576"
+  },
+  {
+   "kind": "Pair",
+   "key": "js0.marker_class.size_in_bytes",
+   "value": "576"
+  },
+  {
+   "kind": "Pair",
+   "key": "channel_description.size_in_bytes",
+   "value": "776"
+  },
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "7a859f1689880db0814a8b897d140a5c748b7aa4ed1536444886637cdbea779e"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 35,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "a7ebdbab-f0ad-4b58-87ea-43673180ac0d",
+   "name": "js0.antigen",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "15c9013f-92a5-4ad5-a43c-d90a088e9e0c",
+   "name": "channel_description",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "6f97bb04-2039-482e-b192-8319eb3a82bc",
+   "name": "js0.marker_class",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": -1.0
+  }
+ ],
+ "dataDirectory": "data/7a/85/7a859f1689880db0814a8b897d140a5c748b7aa4ed1536444886637cdbea779e",
+ "relation": {
+  "kind": "Relation",
+  "id": "199ba1c9-32d0-4098-8cea-83801c677251"
+ },
+ "size": 0,
+ "storageSize": 17672.0,
+ "queryHash": "ee8c7c4f7f812078991eab9b338bab2e",
+ "queryTableType": "row",
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "Relation",
+   "id": "a43220c4-04fb-49db-a33e-8a3a0d921df5"
+  },
+  "colColumns": [],
+  "rowColumns": [],
+  "axisQueries": [],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": []
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "",
+    "version": "",
+    "operatorId": "",
+    "operatorKind": "",
+    "propertyValues": [],
+    "url": {
+     "kind": "Url",
+     "uri": ""
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}

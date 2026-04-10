@@ -1,0 +1,43 @@
+{
+ "kind": "FileDocument",
+ "id": "tercenFCS.zip",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "tercenFCS.zip",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "dataUri": "lfs/e4/a9/d591ee7f5a372dea575c93081f37a2eef2722ef57d597838a33684e2417e",
+ "metadata": {
+  "kind": "FileMetadata",
+  "contentType": "",
+  "cacheControl": "",
+  "contentEncoding": "",
+  "contentLanguage": "",
+  "md5Hash": ""
+ },
+ "size": 1919298747,
+ "storageSize": 1919298747.0
+}

@@ -1,0 +1,144 @@
+{
+ "kind": "TableSchema",
+ "id": "18e41ac85bceebcc6f0f7fb6c89f3ac00ae59bf54f0ec76a4188ee2e4a5ced15",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "Exported_Table_Flow Immunophenotyping - Scyan (PopMarkerMap_JDM_update)_Export output_2025-12-17-081229",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "18e41ac85bceebcc6f0f7fb6c89f3ac00ae59bf54f0ec76a4188ee2e4a5ced15"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "71",
+ "nRows": 2457000,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "159b174a-523b-4f89-8806-adbfa5087c39",
+   "name": "umap..filename",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "ffc503ed-0254-473b-93c3-f7e7b0eba04a",
+   "name": "umap..event_id",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "344f53e3-4d20-4617-826d-e50f33add849",
+   "name": "scyan.Predicted_Population",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d539a0ee-ae5c-4fc9-826e-2e4eaa739f96",
+   "name": "scyan.Log_Prob",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "4c6baff7-5756-4bf3-9e9b-3b6ffc7e4305",
+   "name": "umap.umap.1",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "8759f4f1-4225-49b0-831b-4760bb821c68",
+   "name": "umap.umap.2",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/18/e4/18e41ac85bceebcc6f0f7fb6c89f3ac00ae59bf54f0ec76a4188ee2e4a5ced15",
+ "relation": {
+  "kind": "Relation",
+  "id": "50cd4a63-f16f-4d9c-85e0-e16ebac5a2a4"
+ },
+ "size": 0,
+ "storageSize": 80432424.0
+}

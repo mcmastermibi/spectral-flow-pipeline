@@ -1,0 +1,273 @@
+{
+ "kind": "ComputedTableSchema",
+ "id": "acd471725a68300b462c4948811c6577d38628de7570c187d40ba36b7f99fb7b",
+ "isDeleted": false,
+ "rev": "",
+ "description": "",
+ "name": "40ec5f50-9f78-11f0-bfda-c9300f90e7c4",
+ "acl": {
+  "kind": "Acl",
+  "owner": "",
+  "aces": []
+ },
+ "createdDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "lastModifiedDate": {
+  "kind": "Date",
+  "value": ""
+ },
+ "urls": [],
+ "tags": [],
+ "meta": [
+  {
+   "kind": "Pair",
+   "key": "SHA256",
+   "value": "acd471725a68300b462c4948811c6577d38628de7570c187d40ba36b7f99fb7b"
+  }
+ ],
+ "url": {
+  "kind": "Url",
+  "uri": ""
+ },
+ "version": "",
+ "isPublic": false,
+ "projectId": "",
+ "folderId": "",
+ "nRows": 1261,
+ "columns": [
+  {
+   "kind": "ColumnSchema",
+   "id": "8bd7a006-892a-4639-9430-667da6f17922",
+   "name": "hist1.counts",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "21130aa4-b2ab-4f27-bd18-4d0bd3f57d11",
+   "name": "hist1.density",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "d34b8283-a4ec-4722-95a6-e843c6361c9c",
+   "name": "hist1.mids",
+   "type": "double",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "3ecd917e-29ec-465b-b47e-b6e83cee73d8",
+   "name": "hist1.bins",
+   "type": "string",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  },
+  {
+   "kind": "ColumnSchema",
+   "id": "58b076ef-93ce-4a08-9dd4-1263146a959a",
+   "name": ".ri",
+   "type": "int32",
+   "nRows": 0,
+   "size": -1,
+   "metaData": {
+    "kind": "ColumnSchemaMetaData",
+    "sort": [],
+    "ascending": true,
+    "quartiles": [],
+    "properties": []
+   },
+   "storageSize": 0.0
+  }
+ ],
+ "dataDirectory": "data/ac/d4/acd471725a68300b462c4948811c6577d38628de7570c187d40ba36b7f99fb7b",
+ "relation": {
+  "kind": "Relation",
+  "id": "296b8493-7626-4843-9ec6-0240f52505c8"
+ },
+ "size": 54232,
+ "storageSize": 54232.0,
+ "query": {
+  "kind": "CubeQuery",
+  "relation": {
+   "kind": "RenameRelation",
+   "id": "144e1c83-8dc2-47f3-988f-4ad4a6eda0c8",
+   "relation": {
+    "kind": "CompositeRelation",
+    "id": "529d2b6b-05af-4a68-9c3e-f3816c050084",
+    "joinOperators": [
+     {
+      "kind": "JoinOperator",
+      "joinType": "leftOuter",
+      "leftPair": {
+       "kind": "ColumnPair",
+       "lColumns": [
+        ".ri"
+       ],
+       "rColumns": [
+        "1d6697a05da1ad9d09fabe773deb2bb4a0f96278c959f1a874d5561af885b72d._rids"
+       ]
+      },
+      "rightRelation": {
+       "kind": "SimpleRelation",
+       "id": "1d6697a05da1ad9d09fabe773deb2bb4a0f96278c959f1a874d5561af885b72d",
+       "index": 1
+      }
+     }
+    ],
+    "mainRelation": {
+     "kind": "SimpleRelation",
+     "id": "c55e5ee0413e654fab0424a1b8e8bd6841523e8ac19035ba226fd9870895a6cd",
+     "index": 0
+    }
+   },
+   "inNames": [
+    ".ci",
+    ".ri",
+    "logicle.value",
+    "c55e5ee0413e654fab0424a1b8e8bd6841523e8ac19035ba226fd9870895a6cd._rids",
+    "c55e5ee0413e654fab0424a1b8e8bd6841523e8ac19035ba226fd9870895a6cd.tlbId",
+    "js0.antigen",
+    "fcs.variable",
+    "1d6697a05da1ad9d09fabe773deb2bb4a0f96278c959f1a874d5561af885b72d._rids",
+    "1d6697a05da1ad9d09fabe773deb2bb4a0f96278c959f1a874d5561af885b72d.tlbId",
+    "js0.antigen",
+    "fcs.variable"
+   ],
+   "outNames": [
+    ".ci",
+    ".ri",
+    "logicle.value",
+    "c55e5ee0413e654fab0424a1b8e8bd6841523e8ac19035ba226fd9870895a6cd._rids",
+    "c55e5ee0413e654fab0424a1b8e8bd6841523e8ac19035ba226fd9870895a6cd.tlbId",
+    "js0.antigen",
+    "fcs.variable",
+    "1d6697a05da1ad9d09fabe773deb2bb4a0f96278c959f1a874d5561af885b72d._rids",
+    "1d6697a05da1ad9d09fabe773deb2bb4a0f96278c959f1a874d5561af885b72d.tlbId",
+    "logicle..antigen",
+    "logicle..variable"
+   ]
+  },
+  "colColumns": [],
+  "rowColumns": [
+   {
+    "kind": "Factor",
+    "name": "logicle..antigen",
+    "type": "string"
+   },
+   {
+    "kind": "Factor",
+    "name": "logicle..variable",
+    "type": "string"
+   }
+  ],
+  "axisQueries": [
+   {
+    "kind": "CubeAxisQuery",
+    "pointSize": 4,
+    "chartType": "point",
+    "yAxis": {
+     "kind": "Factor",
+     "name": "logicle.value",
+     "type": "double"
+    },
+    "yAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "xAxis": {
+     "kind": "Factor",
+     "name": "",
+     "type": "string"
+    },
+    "xAxisSettings": {
+     "kind": "AxisSettings",
+     "meta": []
+    },
+    "errors": [],
+    "labels": [],
+    "colors": [],
+    "preprocessors": []
+   }
+  ],
+  "filters": {
+   "kind": "Filters",
+   "removeNaN": true,
+   "namedFilters": []
+  },
+  "operatorSettings": {
+   "kind": "OperatorSettings",
+   "namespace": "hist1",
+   "operatorRef": {
+    "kind": "OperatorRef",
+    "name": "Histogram",
+    "version": "0.2.0",
+    "operatorId": "35",
+    "operatorKind": "ROperator",
+    "propertyValues": [
+     {
+      "kind": "PropertyValue",
+      "name": "n_bins",
+      "value": "30"
+     }
+    ],
+    "url": {
+     "kind": "Url",
+     "uri": "https://github.com/tercen/histogram_operator"
+    },
+    "operatorSpec": {
+     "kind": "OperatorSpec",
+     "ontologyUri": "",
+     "ontologyVersion": "",
+     "inputSpecs": [],
+     "outputSpecs": []
+    }
+   },
+   "environment": [],
+   "operatorModel": {
+    "kind": "OperatorModel"
+   }
+  },
+  "qtHash": "",
+  "columnHash": "",
+  "rowHash": ""
+ }
+}
