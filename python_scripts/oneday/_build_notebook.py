@@ -47,6 +47,7 @@ No CytoNorm — the dataset is one batch by construction.
 | 11 | Cluster annotation (interactive widget) |
 | 12 | Differential analysis: paired Wilcoxon vs reference + Friedman omnibus |
 | 13 | Export: `.h5ad` + cofactors + frequency tables |
+| 14 | Self-contained HTML report |
 
 > **Power note.** With *n* donors paired across conditions, the smallest achievable Wilcoxon *p* is 1 / 2^(*n*-1). For *n* = 3 that's 0.25 — Friedman maxes around 0.12. Don't expect FDR-significant results below ~5 donors; the pipeline still gives you effect sizes (`median_diff`) which are interpretable independent of *p*.
 """)
@@ -69,10 +70,11 @@ HERE = Path.cwd().resolve()
 ONEDAY_DIR = HERE if HERE.name == "oneday" else HERE / "python_scripts" / "oneday"
 sys.path.insert(0, str(ONEDAY_DIR))
 
-import io_oneday          as io
-import cofactors_estimate as ce
-import cofactors_review   as cr
-import differential_oneday as do
+import io_oneday            as io
+import cofactors_estimate   as ce
+import cofactors_review     as cr
+import differential_oneday  as do
+import generate_report_oneday as gro
 
 print("oneday helpers loaded from", ONEDAY_DIR)
 """)
@@ -478,6 +480,14 @@ freqs_wide.to_excel(OUTPUT_DIR / 'cell_cluster_frequencies.xlsx', index=False)
 print(f"Wrote {OUTPUT_DIR / 'cell_cluster_frequencies.xlsx'}")
 
 print("\nDone.")
+""")
+
+# ── 14. HTML report ────────────────────────────────────────────────────────
+md(r"""## 14 · HTML report
+
+Bundles everything in `analysis_output_oneday/` (cofactor review, delta-area, UMAP gallery, expression heatmap, frequency tables, Wilcoxon + Friedman, trajectories, cluster annotations) into one self-contained HTML you can email or share.""")
+code(r"""report_path = gro.build_report(cfg)
+print(f"\nOpen the report: {report_path}")
 """)
 
 
