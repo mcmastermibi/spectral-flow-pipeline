@@ -15,6 +15,9 @@ dependencies:
   - seaborn
   - tqdm
   - openpyxl          # Excel I/O
+  - plotly            # Interactive charts (HTML report)
+  - pyyaml            # config_oneday.yaml loader (oneday pipeline)
+  - ipywidgets        # cluster annotation widget
 
   # ── Single-cell / AnnData stack ─────────────────────────────────────────
   - anndata
