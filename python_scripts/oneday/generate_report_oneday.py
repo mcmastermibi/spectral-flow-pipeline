@@ -145,7 +145,8 @@ def _summary_section(cfg: dict, output_dir: Path,
                       panel: pd.DataFrame | None,
                       metadata: pd.DataFrame | None,
                       cofactors: pd.DataFrame | None,
-                      friedman: pd.DataFrame | None) -> str:
+                      friedman: pd.DataFrame | None,
+                      rm_anova: pd.DataFrame | None = None) -> str:
     items = [
         ("Experiment", cfg.get("experiment_name", "—")),
         ("Date generated", datetime.now().strftime("%Y-%m-%d %H:%M")),
@@ -169,6 +170,10 @@ def _summary_section(cfg: dict, output_dir: Path,
         sig = friedman[friedman["p"] < 0.05]
         items.append(("Clusters with Friedman p<0.05",
                       f"{len(sig)} / {len(friedman)}"))
+    if rm_anova is not None and "p" in rm_anova.columns:
+        sig = rm_anova[rm_anova["p"] < 0.05]
+        items.append(("Clusters with RM-ANOVA p<0.05",
+                      f"{len(sig)} / {len(rm_anova)}"))
 
     rows = "".join(
         f'<dt class="col-sm-4 col-lg-3">{k}</dt>'
@@ -227,24 +232,79 @@ def _umap_section(output_dir: Path) -> str:
 
 
 def _diff_section(output_dir: Path, paired: pd.DataFrame | None,
-                  friedman: pd.DataFrame | None) -> str:
+                  friedman: pd.DataFrame | None,
+                  *,
+                  paired_t: pd.DataFrame | None = None,
+                  rm_anova: pd.DataFrame | None = None) -> str:
     diff_dir = output_dir / "differential_analysis"
     body = ""
 
-    # Trajectory image (if Section 12 generated it)
+    # ── Cluster strip plots (most useful at-a-glance) ──
+    body += _img_card("Per-cluster donor frequencies — top-ranked clusters",
+                       diff_dir / "cluster_strips_top.png")
+    body += _img_card("Per-cluster donor frequencies — all clusters",
+                       diff_dir / "cluster_strips_all.png")
+
+    # ── Trajectories (line plots) ──
     body += _img_card("Per-donor trajectories — top clusters",
                        diff_dir / "trajectories_top_clusters.png")
 
-    if friedman is not None:
-        body += '<h5 class="mt-4 mb-2">Friedman omnibus (across all conditions, paired by donor)</h5>'
-        body += _df_table(friedman.head(40), numeric_format="{:.3g}")
+    # ── Significance overview ──
+    body += '<h5 class="mt-4 mb-2">Significance overview</h5>'
+    body += '<div class="row g-2">'
+    for label, fname in (
+        ("Friedman omnibus",    "significance_friedman.png"),
+        ("RM-ANOVA omnibus",    "significance_rm_anova.png"),
+        ("Paired Wilcoxon",     "significance_wilcoxon.png"),
+        ("Paired t-test",       "significance_ttest.png"),
+    ):
+        p = diff_dir / fname
+        if p.exists():
+            body += f"""
+<div class="col-12 col-lg-6 mb-3">
+  <div class="card h-100">
+    <div class="card-header py-1 px-2 small fw-semibold">{label}</div>
+    <div class="card-body p-1 text-center">
+      <img src="{_b64_png(p)}" class="img-fluid rounded">
+    </div>
+  </div>
+</div>"""
+    body += '</div>'
 
-    if paired is not None:
-        body += '<h5 class="mt-4 mb-2">Paired Wilcoxon (each non-reference condition vs reference)</h5>'
-        for comp, sub in paired.groupby("comparison", observed=True):
+    # ── Omnibus tables: Friedman + RM-ANOVA side-by-side ──
+    if friedman is not None or rm_anova is not None:
+        body += '<h5 class="mt-4 mb-2">Omnibus tests across conditions (paired by subject)</h5>'
+        body += '<div class="row g-3">'
+        if friedman is not None:
+            body += '<div class="col-12 col-xl-6"><strong>Friedman</strong>'
+            body += _df_table(friedman.head(40), numeric_format="{:.3g}")
+            body += '</div>'
+        if rm_anova is not None:
+            body += '<div class="col-12 col-xl-6"><strong>RM-ANOVA</strong>'
+            body += _df_table(rm_anova.head(40), numeric_format="{:.3g}")
+            body += '</div>'
+        body += '</div>'
+
+    # ── Paired tables: Wilcoxon + t-test side-by-side per comparison ──
+    if paired is not None or paired_t is not None:
+        body += '<h5 class="mt-4 mb-2">Paired tests vs reference</h5>'
+        comparisons = set()
+        if paired   is not None: comparisons.update(paired["comparison"].unique())
+        if paired_t is not None: comparisons.update(paired_t["comparison"].unique())
+        for comp in sorted(comparisons):
             body += f'<div class="mt-3"><strong>{comp}</strong></div>'
-            body += _df_table(sub.sort_values("q").head(20),
-                              numeric_format="{:.3g}")
+            body += '<div class="row g-3">'
+            if paired is not None:
+                w = paired[paired["comparison"] == comp].sort_values("q").head(20)
+                body += '<div class="col-12 col-xl-6"><span class="text-muted small">Wilcoxon</span>'
+                body += _df_table(w, numeric_format="{:.3g}")
+                body += '</div>'
+            if paired_t is not None:
+                t = paired_t[paired_t["comparison"] == comp].sort_values("q").head(20)
+                body += '<div class="col-12 col-xl-6"><span class="text-muted small">t-test</span>'
+                body += _df_table(t, numeric_format="{:.3g}")
+                body += '</div>'
+            body += '</div>'
 
     return _section("Differential analysis", body, sid="differential")
 
@@ -287,6 +347,10 @@ def build_report(cfg: dict, *, output_path: Path | None = None) -> Path:
                             / "friedman_conditions.xlsx")
     paired   = _safe_excel(output_dir / "differential_analysis"
                             / "wilcoxon_paired_all.xlsx")
+    paired_t = _safe_excel(output_dir / "differential_analysis"
+                            / "ttest_paired_all.xlsx")
+    rm_anova = _safe_excel(output_dir / "differential_analysis"
+                            / "rm_anova_conditions.xlsx")
     freqs    = _safe_excel(output_dir / "cell_cluster_frequencies.xlsx")
     if freqs is not None and "metacluster" not in freqs.columns:
         # We exported wide; pivot back to long for the section helper
@@ -304,11 +368,13 @@ def build_report(cfg: dict, *, output_path: Path | None = None) -> Path:
     body = ""
     body += f"<h1 class='mb-1'>{title}</h1>"
     body += "<p class='text-muted'>Single-acquisition spectral flow analysis report.</p>\n"
-    body += _summary_section(cfg, output_dir, panel, metadata, cofactors, friedman)
+    body += _summary_section(cfg, output_dir, panel, metadata, cofactors,
+                              friedman, rm_anova)
     body += _cofactor_section(output_dir, cofactors)
     body += _flowsom_section(output_dir, freqs, cfg)
     body += _umap_section(output_dir)
-    body += _diff_section(output_dir, paired, friedman)
+    body += _diff_section(output_dir, paired, friedman,
+                            paired_t=paired_t, rm_anova=rm_anova)
     body += _annotation_section(output_dir)
 
     html = _HEAD.format(title=title) + body + _TAIL
