@@ -23,12 +23,12 @@ def code(text: str) -> None:
 
 
 # ── 0. Title ────────────────────────────────────────────────────────────────
-md(r"""# CYTOSHRINK · oneday pipeline
+md(r"""# Spectral Flow Pipeline · one-day
 
 Single-acquisition spectral-flow analysis. Donor-paired condition design (e.g. drug × DMSO).
 No CytoNorm — the dataset is one batch by construction.
 
-> Companion variant: see `../long/CYTOSHRINK_long_pipeline.ipynb` for the longitudinal cohort pipeline (CytoNorm, mixed ANOVA, clinical associations).
+> Companion variant: see `../long/CYTOSHRINK_long_pipeline.ipynb` for the **long** (longitudinal cohort) pipeline — CytoNorm, mixed ANOVA, clinical associations.
 
 **Workflow**
 

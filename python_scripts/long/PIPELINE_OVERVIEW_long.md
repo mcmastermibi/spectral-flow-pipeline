@@ -1,4 +1,4 @@
-# CYTOSHRINK Pipeline Overview
+# Spectral Flow Pipeline · long · Overview
 
 Python translation of the longitudinal flow cytometry analysis workflow (`script_cohort.Rmd`). Starts from compensated, CD45 pre-gated FCS files and produces normalised data, clusters, UMAP embeddings, and differential abundance results.
 

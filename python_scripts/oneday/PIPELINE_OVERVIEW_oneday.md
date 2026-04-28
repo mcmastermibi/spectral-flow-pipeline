@@ -1,4 +1,4 @@
-# CYTOSHRINK · oneday — Pipeline Overview
+# Spectral Flow Pipeline · one-day · Overview
 
 Section-by-section reference for `CYTOSHRINK_oneday_pipeline.ipynb`. Section numbers mirror the notebook's markdown headers.
 

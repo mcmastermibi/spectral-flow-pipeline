@@ -1,10 +1,10 @@
-# CYTOSHRINK — `long` (longitudinal cohort) pipeline
+# Spectral Flow Pipeline — long (longitudinal cohort)
 
 Longitudinal flow cytometry analysis pipeline for the McMaster MIBI lab. Takes compensated, CD45 pre-gated FCS files and produces batch-normalised data, FlowSOM clusters, UMAP embeddings, differential abundance results, and functional marker frequencies.
 
 Designed for a paired two-arm longitudinal cohort (baseline → cycle 2 → 12 months, treatments A/B), acquired across multiple batches.
 
-> Sister pipeline: see [`../oneday/README_oneday.md`](../oneday/README_oneday.md) for the single-acquisition variant (no CytoNorm; flowVS-driven cofactors; donor-paired condition tests).
+> Sister pipeline: see [`../oneday/README_oneday.md`](../oneday/README_oneday.md) for the **one-day** (single-acquisition) variant — no CytoNorm; flowVS-driven cofactors; donor-paired condition tests.
 
 ---
 

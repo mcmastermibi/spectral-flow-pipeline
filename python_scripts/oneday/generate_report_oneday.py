@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-CYTOSHRINK · oneday · HTML Report Generator
-============================================
+Spectral Flow Pipeline · one-day · HTML Report Generator
+=========================================================
 Bundles the analysis_output_oneday/ folder into a single self-contained HTML
 report (no external image references — all PNGs are base64-embedded). Designed
 to be runnable standalone from CLI or invoked from the notebook's Section 14.
@@ -298,11 +298,12 @@ def build_report(cfg: dict, *, output_path: Path | None = None) -> Path:
                             var_name="metacluster", value_name="freq")
 
     # ── compose
-    title = (f"CYTOSHRINK · oneday · {cfg.get('experiment_name', 'experiment')} "
+    title = (f"Spectral Flow Pipeline · one-day · "
+             f"{cfg.get('experiment_name', 'experiment')} "
              f"({datetime.now().strftime('%Y-%m-%d')})")
     body = ""
     body += f"<h1 class='mb-1'>{title}</h1>"
-    body += "<p class='text-muted'>One-day spectral flow analysis report.</p>\n"
+    body += "<p class='text-muted'>Single-acquisition spectral flow analysis report.</p>\n"
     body += _summary_section(cfg, output_dir, panel, metadata, cofactors, friedman)
     body += _cofactor_section(output_dir, cofactors)
     body += _flowsom_section(output_dir, freqs, cfg)

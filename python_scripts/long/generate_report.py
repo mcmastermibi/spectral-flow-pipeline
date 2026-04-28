@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-CYTOSHRINK HTML Report Generator  (Section 15)
-================================================
+Spectral Flow Pipeline · long · HTML Report Generator  (Section 15)
+====================================================================
 Reads saved analysis outputs and generates a self-contained interactive HTML
 report with embedded images, Plotly charts, and summary tables.
 
@@ -29,7 +29,7 @@ OUTPUT_DIR  = _here.parent.parent / "analysis_output"   # python_scripts/long/ �
 DIFF_DIR    = OUTPUT_DIR / "differential_analysis"
 UMAP_DIR    = OUTPUT_DIR / "UMAP"
 REPORT_DATE = datetime.now().strftime("%Y-%m-%d")
-REPORT_PATH = OUTPUT_DIR / f"CYTOSHRINK_report_{REPORT_DATE}.html"
+REPORT_PATH = OUTPUT_DIR / f"spectral_flow_long_report_{REPORT_DATE}.html"
 
 # ─── Display config ───────────────────────────────────────────────────────────
 NON_BIO          = {"Time","SSC-H","SSC-A","FSC-H","FSC-A","SSC-B-H","SSC-B-A",
@@ -1140,7 +1140,7 @@ html = f"""<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CYTOSHRINK Report — {REPORT_DATE}</title>
+<title>Spectral Flow Pipeline · long · {REPORT_DATE}</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
 <style>
@@ -1196,7 +1196,7 @@ html = f"""<!DOCTYPE html>
 <!-- Sticky navbar -->
 <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
   <div class="container-fluid">
-    <span class="navbar-brand">CYTOSHRINK</span>
+    <span class="navbar-brand">Spectral Flow · long</span>
     <ul class="navbar-nav flex-row flex-wrap gap-1 ms-3">
       {nav_html}
     </ul>
@@ -1207,7 +1207,7 @@ html = f"""<!DOCTYPE html>
 <!-- Header -->
 <div class="report-header">
   <div class="container-fluid">
-    <h1>CYTOSHRINK Analysis Report</h1>
+    <h1>Spectral Flow Pipeline · long · Analysis Report</h1>
     <div class="meta">
       McMaster MIBI Lab &nbsp;·&nbsp; Generated {REPORT_DATE}
       &nbsp;·&nbsp; {n_samples} samples &nbsp;·&nbsp; {n_cells:,} cells
@@ -1229,7 +1229,7 @@ html = f"""<!DOCTYPE html>
 </div>
 
 <footer class="text-center py-3 border-top mt-4">
-  CYTOSHRINK · McMaster MIBI Lab · {REPORT_DATE}
+  Spectral Flow Pipeline · long · McMaster MIBI Lab · {REPORT_DATE}
 </footer>
 
 </body>

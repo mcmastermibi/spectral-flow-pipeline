@@ -1,11 +1,11 @@
-# CYTOSHRINK
+# Spectral Flow Pipeline
 
-Flow cytometry analysis pipelines for the McMaster MIBI lab. Two variants share a common environment and core utilities:
+Spectral flow cytometry analysis pipelines for the McMaster MIBI lab. Two variants share a common environment and core utilities:
 
 | Variant | Use when… | Entry point |
 |---|---|---|
-| **`long`** — longitudinal cohort | Multi-batch acquisition with paired timepoints (e.g. BL → C2 → 12M), two treatment arms, and clinical metadata. CytoNorm batch correction, mixed ANOVA, clinical associations. | [`python_scripts/long/README_long.md`](python_scripts/long/README_long.md) |
-| **`oneday`** — single acquisition | One spectral-flow run, donor-paired condition design (e.g. drug-vs-control). flowVS-driven cofactor selection, no batch normalisation, Friedman + paired Wilcoxon for condition effects. | [`python_scripts/oneday/README_oneday.md`](python_scripts/oneday/README_oneday.md) *(scaffolded — see plan)* |
+| **long** — longitudinal cohort | Multi-batch acquisition with paired timepoints (e.g. BL → C2 → 12M), two treatment arms, and clinical metadata. CytoNorm batch correction, mixed ANOVA, clinical associations. | [`python_scripts/long/README_long.md`](python_scripts/long/README_long.md) |
+| **one-day** — single acquisition | One spectral-flow run, donor-paired condition design (e.g. drug-vs-control). flowVS-driven cofactor selection, no batch normalisation, Friedman + paired Wilcoxon (and parametric companions) for condition effects. | [`python_scripts/oneday/README_oneday.md`](python_scripts/oneday/README_oneday.md) |
 
 Both variants use the same conda environment ([`environment.yml`](environment.yml)) and shared helpers in `python_scripts/lib/`.
 

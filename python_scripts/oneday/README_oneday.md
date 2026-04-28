@@ -1,8 +1,8 @@
-# CYTOSHRINK — `oneday` (single-acquisition) pipeline
+# Spectral Flow Pipeline — one-day (single-acquisition)
 
 Single-batch spectral flow cytometry analysis for the McMaster MIBI lab. Takes pre-gated FCS files from one acquisition and produces transformed, clustered, embedded data with donor-paired condition tests. No batch-correction step (one batch by construction). Cofactors are auto-estimated with a human-in-the-loop histogram review before transformation.
 
-> Sister pipeline: see [`../long/README_long.md`](../long/README_long.md) for the longitudinal cohort variant (CytoNorm, mixed ANOVA, clinical associations).
+> Sister pipeline: see [`../long/README_long.md`](../long/README_long.md) for the **long** (longitudinal cohort) variant — CytoNorm, mixed ANOVA, clinical associations.
 
 ---
 
