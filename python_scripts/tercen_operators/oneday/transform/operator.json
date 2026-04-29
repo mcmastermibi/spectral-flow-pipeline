@@ -1,0 +1,10 @@
+{
+  "name": "transform_oneday",
+  "description": "Spectral Flow Pipeline (one-day) — transform step. Implementation pending.",
+  "tags": ["spectral-flow", "one-day", "stub"],
+  "operatorSpec": {
+    "kind": "OperatorSpec",
+    "language": "python",
+    "version": "0.0.1"
+  }
+}

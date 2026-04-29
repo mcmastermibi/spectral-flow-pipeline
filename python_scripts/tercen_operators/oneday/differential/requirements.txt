@@ -1,0 +1,5 @@
+tercen
+polars
+pandas
+numpy
+scipy

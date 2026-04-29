@@ -1,0 +1,30 @@
+{
+  "name": "cofactor_estimate_oneday",
+  "description": "Per-marker arcsinh cofactor estimation (Python variance-stabilisation grid search, after Azad et al. 2016) for one-day spectral flow runs. Input: events long-table with marker as row factor and a fluorescence value on the Y axis. Output: one cofactor per marker.",
+  "tags": ["spectral-flow", "one-day", "cofactor", "asinh", "transformation"],
+  "operatorSpec": {
+    "kind": "OperatorSpec",
+    "language": "python",
+    "version": "0.1.0",
+    "properties": [
+      {
+        "kind": "DoubleProperty",
+        "name": "cofactor_subsample_per_file",
+        "defaultValue": 20000,
+        "description": "Per-file subsample size when computing the variance-stabilisation criterion. 0 = use all events."
+      },
+      {
+        "kind": "DoubleProperty",
+        "name": "cofactor_n_bins",
+        "defaultValue": 10,
+        "description": "Number of equal-density bins used in Bartlett's K\u00b2 evaluation per cofactor candidate."
+      },
+      {
+        "kind": "StringProperty",
+        "name": "cofactor_grid",
+        "defaultValue": "50,100,200,500,800,1500,3000,5000,8000,12000,20000",
+        "description": "Comma-separated cofactor candidates."
+      }
+    ]
+  }
+}
