@@ -45,9 +45,9 @@ EOF
 python -m ipykernel install --user --name cytoshrink --display-name "Python (cytoshrink)"
 
 # ── 7. Launch JupyterLab ──────────────────────────────────────────────────
-#    Then open:  python_scripts/CYTOSHRINK_pipeline.ipynb
+#    Then open:  python_scripts/long/CYTOSHRINK_long_pipeline.ipynb
 #    Select kernel:  Python (cytoshrink)
-jupyter lab /Users/jamiemcnicol/cytoshrink/python_scripts/CYTOSHRINK_pipeline.ipynb
+jupyter lab /Users/jamiemcnicol/cytoshrink/python_scripts/long/CYTOSHRINK_long_pipeline.ipynb
 
 # =============================================================================
 # TROUBLESHOOTING
