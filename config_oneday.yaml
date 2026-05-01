@@ -1,0 +1,130 @@
+# =============================================================================
+# CYTOSHRINK · oneday pipeline · config template
+# =============================================================================
+# Copy this file alongside your experiment metadata (e.g.,
+# /Volumes/LaCie/<experiment>/config_oneday.yaml) and edit the values for
+# your run. Pipeline reads it via io_oneday.load_config(path).
+#
+# Conventions
+#   - Paths may contain ~ and ${ENV_VAR}; both are expanded at load time.
+#   - All paths are resolved relative to the YAML file's location if not
+#     absolute (so the same config works on different machines).
+#   - Lists may be omitted/empty; the pipeline will warn rather than error.
+# =============================================================================
+
+experiment_name: gdt          # short label used in output filenames + plot titles
+
+# ── Inputs ───────────────────────────────────────────────────────────────────
+fcs_dir: "/Volumes/LaCie/gdt/Pre-gated FCS files"   # one folder of .fcs files
+metadata_csv: "/Volumes/LaCie/gdt/metadata/metadata.csv"
+panel_csv:    "/Volumes/LaCie/gdt/metadata/panel.csv"
+
+# Cofactors — file may not exist on first run; cofactor estimation creates it.
+# After estimation, hand-edit this file to override individual markers, then
+# re-run the pipeline from the "apply cofactors" cell.
+cofactors_csv: "/Volumes/LaCie/gdt/metadata/cofactors.csv"
+
+# ── Output ───────────────────────────────────────────────────────────────────
+output_dir: "/Volumes/LaCie/gdt/analysis_output_oneday"
+
+# ── Metadata column mapping ──────────────────────────────────────────────────
+# Tells the loader which columns in metadata_csv correspond to the experimental
+# axes the pipeline reasons about. Edit per experiment.
+filename_col:        filename       # FCS basename. If absent, loader matches
+                                    # FCS files to metadata rows via subject ×
+                                    # condition tokens and adds this column.
+subject_col:         Donor          # paired unit (donor / patient / mouse)
+condition_col:       Condition      # comparison axis (drug / timepoint / etc.)
+reference_condition: DMSO           # baseline level for paired tests
+
+# Extra metadata columns to carry through to adata.obs (optional).
+extra_metadata_cols: []
+
+# ── Markers ──────────────────────────────────────────────────────────────────
+# Two lists drawn from the panel: 'type' markers used for FlowSOM clustering
+# (lineage) and 'state' markers used only for visualisation + functional
+# (GMM-thresholded) analysis. Names must match adata.var_names (which the FCS
+# loader populates from the antigen column $PnS).
+#
+# If left empty, the pipeline will show what's available and ask you to fill in.
+marker_type_cols:
+  - CD3
+  - CD4
+  - CD8
+  - CD14
+  - CD16
+  - CD19
+  - CD27
+  - CD28
+  - CD45RA
+  - CD56
+  - CD57
+  - CD127
+  - CD161
+  - CCR6
+  - CCR7
+  - HLA-DR
+  - NKG2A
+  - NKG2D
+  - TCRvd2
+
+marker_state_cols:
+  - CD25
+  - CD38
+  - CD95
+  - CXCR3
+  - CXCR5
+  - CCR4
+  - CTLA-4
+  - ICOS
+  - LAG3
+  - NKP44
+  - PD-1
+  - TIGIT
+
+# Markers in the FCS file that should be excluded from analysis (e.g. viability,
+# autofluorescence, scatter). Pipeline will not transform, cluster, or plot
+# these. Time/FSC/SSC are dropped automatically.
+markers_exclude:
+  - Live-Dead
+  - AF-A
+
+# ── Cofactor estimation ──────────────────────────────────────────────────────
+cofactor_method: load_only       # flowVS | python | load_only
+                              #   flowVS    → call flowVS::estParamFlowVS via Rscript
+                              #   python    → grid-search asinh cofactor minimising
+                              #               Bartlett's K² across files (no R needed)
+                              #   load_only → skip estimation, just read cofactors_csv
+
+# Grid for the python backend; ignored when cofactor_method=flowVS.
+cofactor_python_grid: [50, 100, 200, 500, 800, 1500, 3000, 5000, 8000, 12000, 20000]
+
+# Subsample size per file when estimating cofactors (faster + plenty of signal).
+cofactor_subsample_per_file: 20000
+
+# ── QC (PeacoQC-inspired, time-based) ────────────────────────────────────────
+qc_n_bins:         200
+qc_mad:            8
+qc_min_channels:   3
+
+# ── FlowSOM clustering ───────────────────────────────────────────────────────
+flowsom_n_clus:        20            # tune via the delta-area sweep cell
+flowsom_xdim:          10            # SOM grid width (x*y total nodes)
+flowsom_ydim:          10
+flowsom_seed:          42
+delta_area_subsample:  50000         # subsample size for the elbow plot
+
+# ── UMAP ─────────────────────────────────────────────────────────────────────
+umap_train_n_per_file: 5000          # cells per file used to fit the model
+umap_n_neighbors:      30
+umap_min_dist:         0.1
+umap_seed:             42
+
+# ── Memory / subsampling ─────────────────────────────────────────────────────
+max_cells_per_file: null             # null = use all events (gdt is small enough)
+
+# ── Functional marker (GMM) thresholding ─────────────────────────────────────
+gmm_min_separation: 0.5              # arcsinh units between GMM means before
+                                     # treating a marker as bimodal
+gmm_tail_sd:        2.0              # threshold = mean(low) + tail_sd * sd(low)
+                                     # for unimodal / compressed markers
